@@ -22,7 +22,7 @@ at a time:
 
 ```bash
 source /home/zw/DD/.venv/bin/activate
-cd /home/zw/PRICAI
+cd $ALTA_ROOT
 CUDA_VISIBLE_DEVICES=0,1 python code/run_qwen_matched_ablation.py minus_explicit_status
 CUDA_VISIBLE_DEVICES=0,1 python code/run_qwen_matched_ablation.py minus_alternative_enumeration
 CUDA_VISIBLE_DEVICES=0,1 python code/run_qwen_matched_ablation.py minus_gricean_cues
@@ -69,7 +69,7 @@ echo:
 
 ```bash
 source /home/zw/DD/.venv/bin/activate
-cd /home/zw/PRICAI
+cd $ALTA_ROOT
 python code/run_gpt_matched_ablation.py minus_explicit_status
 python code/run_gpt_matched_ablation.py minus_alternative_enumeration
 python code/run_gpt_matched_ablation.py minus_gricean_cues

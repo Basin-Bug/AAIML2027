@@ -16,8 +16,8 @@ from statistics import mean
 from typing import Dict, Iterable, List, Mapping, Sequence, Tuple
 
 ROOT = Path("/home/zw/DD/askbench_prism_work")
-DEFAULT_JSON = Path("/home/zw/PRICAI/askbench_crible_alta/askbench_crible_bootstrap.json")
-DEFAULT_MD = Path("/home/zw/PRICAI/askbench_crible_alta/askbench_crible_bootstrap.md")
+DEFAULT_JSON = Path("$ALTA_ROOT/askbench_crible_alta/askbench_crible_bootstrap.json")
+DEFAULT_MD = Path("$ALTA_ROOT/askbench_crible_alta/askbench_crible_bootstrap.md")
 
 SYSTEM_PATHS = {
     "plain": {
@@ -33,8 +33,8 @@ SYSTEM_PATHS = {
         "ask_overconfidence": ROOT / "askbench_behavior_results_fata_repaired_20260802_v2/ask_overconfidence/fata_guidance_repaired/askbench_detailed_results.json",
     },
     "crible": {
-        "ask_mind": Path("/home/zw/PRICAI/askbench_crible_alta/repaired_results/ask_mind/alta_crible_repaired/askbench_detailed_results.json"),
-        "ask_overconfidence": Path("/home/zw/PRICAI/askbench_crible_alta/repaired_results/ask_overconfidence/alta_crible_repaired/askbench_detailed_results.json"),
+        "ask_mind": Path("$ALTA_ROOT/askbench_crible_alta/repaired_results/ask_mind/alta_crible_repaired/askbench_detailed_results.json"),
+        "ask_overconfidence": Path("$ALTA_ROOT/askbench_crible_alta/repaired_results/ask_overconfidence/alta_crible_repaired/askbench_detailed_results.json"),
     },
     "strong": {
         "ask_mind": ROOT / "askbench_behavior_results_strong_repaired_20260803/ask_mind/strong_guidance_repaired/askbench_detailed_results.json",

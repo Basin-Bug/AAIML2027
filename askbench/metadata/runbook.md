@@ -16,7 +16,7 @@ This package runs CRIBLE under the same native AskBench protocol as the existing
 Run the code-only sanity build first. This checks schema/config/leakage but must not be used to tune the prompt from aggregate performance.
 
 ```bash
-cd /home/zw/PRICAI
+cd $ALTA_ROOT
 /home/zw/DD/.venv/bin/python askbench_crible_alta/build_experiment.py \
   --output askbench_crible_alta/sanity_run \
   --limit 5
@@ -25,7 +25,7 @@ cd /home/zw/PRICAI
 Build the full frozen run exactly once:
 
 ```bash
-cd /home/zw/PRICAI
+cd $ALTA_ROOT
 /home/zw/DD/.venv/bin/python askbench_crible_alta/build_experiment.py
 sha256sum askbench_crible_alta/crible_behavior_prompt.txt
 cat askbench_crible_alta/frozen_run/freeze_manifest.json
@@ -77,7 +77,7 @@ curl -s http://127.0.0.1:8013/v1/models
 The new CRIBLE condition writes to its own directory and leaves the earlier DD results untouched. Existing Plain, Weak, FATA, and Strong results can be reused because the benchmark, candidate, judge/simulator, decoding settings, and three-turn protocol match.
 
 ```bash
-cd /home/zw/PRICAI
+cd $ALTA_ROOT
 bash askbench_crible_alta/run_condition.sh crible
 ```
 

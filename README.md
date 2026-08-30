@@ -73,7 +73,7 @@ omissions. Explanatory bullets summarize the accompanying metadata.
 
 ## Statistical Units
 
-PRICAI classification, response evaluation, and ablation intervals resample 47
+ALTA classification, response evaluation, and ablation intervals resample 47
 source-passage clusters. AskBench behavioral intervals use paired benchmark rows.
 
 ## GPT Full Provenance

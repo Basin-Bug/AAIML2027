@@ -31,7 +31,7 @@
     "max_tokens": 4096
   },
   "policy": {
-    "path": "/home/zw/PRICAI/askbench_crible_alta/crible_behavior_prompt.txt",
+    "path": "$ALTA_ROOT/askbench_crible_alta/crible_behavior_prompt.txt",
     "sha256": "43cb2185032a43e49792e56bf19afaa0670f7304e2c357825e7deef28d77593c"
   },
   "source_data": {

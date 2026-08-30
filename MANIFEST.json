@@ -2,10 +2,10 @@
   "artifact": "CRIBLE ALTA English experiments",
   "created_utc": "2026-08-30T03:49:53.001968+00:00",
   "file_count_excluding_indexes": 110,
-  "total_size_bytes_excluding_indexes": 106500215,
+  "total_size_bytes_excluding_indexes": 106500045,
   "notes": {
     "language": "English only",
-    "pricai_units": "238 items in 47 source-passage clusters",
+    "alta_units": "238 items in 47 source-passage clusters",
     "judge_cells": "18 informed plus 18 reference-category-blind cells",
     "gpt_full": "Uses ans3-gpt-v2-final-keyed.json: 52 PC reruns matched by exact context plus utterance; 238 unique items.",
     "excluded": "API keys, Japanese experiments, obsolete v1 outputs, failed API backups, and transient rerun files are excluded."
@@ -14,534 +14,534 @@
     {
       "path": "prompts/main/condition_baseline.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/1baseline.txt",
+      "source_path": "$ALTA_ROOT/prompt/1baseline.txt",
       "size_bytes": 4341,
       "sha256": "6c024b9cd899a8ef1a84cb95e654515991d11e3a34cf72dca7483d4b83ecdd27"
     },
     {
       "path": "prompts/main/condition_bdi.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/2BDI.txt",
+      "source_path": "$ALTA_ROOT/prompt/2BDI.txt",
       "size_bytes": 7376,
       "sha256": "cb7d928f7159abd6142de911c978fceefd6b68b969a9ccd8fb23e306279ebcb8"
     },
     {
       "path": "prompts/main/condition_crible_full.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/3PRISM_v2.txt",
+      "source_path": "$ALTA_ROOT/prompt/3PRISM_v2.txt",
       "size_bytes": 9558,
       "sha256": "71b5ce6ae1c4c7e11664f8c60bb258b681e48829e83c641dcc5513735f09e873"
     },
     {
       "path": "prompts/ablation/condition_crible_minus_explicit_status.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/3PRISM_v2_minus_explicit_status.txt",
+      "source_path": "$ALTA_ROOT/prompt/3PRISM_v2_minus_explicit_status.txt",
       "size_bytes": 9230,
       "sha256": "40c0b2c0d77cdaf56aabdba0ff5f0706aee8c275efd83c28841c8c2057b1b61b"
     },
     {
       "path": "prompts/ablation/condition_crible_minus_alternative_enumeration.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/3PRISM_v2_minus_alternative_enumeration.txt",
+      "source_path": "$ALTA_ROOT/prompt/3PRISM_v2_minus_alternative_enumeration.txt",
       "size_bytes": 9390,
       "sha256": "2ab2d4e0714f8ea8cdfa75f823296abd64da5f6accc1c84356ec85e1026fde2f"
     },
     {
       "path": "prompts/ablation/condition_crible_minus_gricean_cues.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/3PRISM_v2_minus_gricean_cues.txt",
+      "source_path": "$ALTA_ROOT/prompt/3PRISM_v2_minus_gricean_cues.txt",
       "size_bytes": 8663,
       "sha256": "0d0dcc07c12eb44c527a161161f26fa9d5cf494eeeeb0050fee73735b161c80b"
     },
     {
       "path": "prompts/judging/reference_informed_response_judge.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/judge.txt",
+      "source_path": "$ALTA_ROOT/prompt/judge.txt",
       "size_bytes": 13793,
       "sha256": "4a6561267483026ee4e28efba5de09c9ba6bf5a605cbc38401caf1ea02704141"
     },
     {
       "path": "prompts/judging/reference_category_blind_response_judge.txt",
       "role": "prompt",
-      "source_path": "/home/zw/PRICAI/prompt/judge-response-blind.txt",
+      "source_path": "$ALTA_ROOT/prompt/judge-response-blind.txt",
       "size_bytes": 2218,
       "sha256": "093fba5e931df5e34bebd22dfbcf59e8495396ab63744e44e5727ca08bb01727"
     },
     {
-      "path": "pricai/generations/generator_qwen__condition_baseline.json",
-      "role": "PRICAI generation output",
-      "source_path": "/home/zw/PRICAI/res/ans1-qwen.json",
+      "path": "alta/generations/generator_qwen__condition_baseline.json",
+      "role": "ALTA generation output",
+      "source_path": "$ALTA_ROOT/res/ans1-qwen.json",
       "size_bytes": 1324456,
       "sha256": "3e1c5f848913398e0dc262c5c17908317a77e9a1441cbe7716fd66868f08c1ed"
     },
     {
-      "path": "pricai/generations/generator_qwen__condition_bdi.json",
-      "role": "PRICAI generation output",
-      "source_path": "/home/zw/PRICAI/res/ans2-qwen.json",
+      "path": "alta/generations/generator_qwen__condition_bdi.json",
+      "role": "ALTA generation output",
+      "source_path": "$ALTA_ROOT/res/ans2-qwen.json",
       "size_bytes": 2068674,
       "sha256": "9f65b18fcfaf71201b92e29d957662cc596acba9b18d51dd192f9c94b772e7fe"
     },
     {
-      "path": "pricai/generations/generator_qwen__condition_crible.json",
-      "role": "PRICAI generation output",
-      "source_path": "/home/zw/PRICAI/res/test.json",
+      "path": "alta/generations/generator_qwen__condition_crible.json",
+      "role": "ALTA generation output",
+      "source_path": "$ALTA_ROOT/res/test.json",
       "size_bytes": 2274721,
       "sha256": "e0fade49dba968006a230c3577a9135f2d4bf7a4c32e13e0bee0544f0dcd4d5a"
     },
     {
-      "path": "pricai/generations/generator_gpt__condition_baseline.json",
-      "role": "PRICAI generation output",
-      "source_path": "/home/zw/PRICAI/res/ans1-gpt.json",
+      "path": "alta/generations/generator_gpt__condition_baseline.json",
+      "role": "ALTA generation output",
+      "source_path": "$ALTA_ROOT/res/ans1-gpt.json",
       "size_bytes": 1108653,
       "sha256": "bafef5852b9d06b345295d2872c9681283ed72a89faccd51bced8eafd1df6167"
     },
     {
-      "path": "pricai/generations/generator_gpt__condition_bdi.json",
-      "role": "PRICAI generation output",
-      "source_path": "/home/zw/PRICAI/res/ans2-gpt.json",
+      "path": "alta/generations/generator_gpt__condition_bdi.json",
+      "role": "ALTA generation output",
+      "source_path": "$ALTA_ROOT/res/ans2-gpt.json",
       "size_bytes": 1548568,
       "sha256": "2f76c4fc10a14e2929f3c14c0e8befc0e34225615103e402255c4cf0fd1e0dcb"
     },
     {
-      "path": "pricai/generations/generator_gpt__condition_crible.json",
-      "role": "PRICAI generation output",
-      "source_path": "/home/zw/PRICAI/res/ans3-gpt-v2-final-keyed.json",
+      "path": "alta/generations/generator_gpt__condition_crible.json",
+      "role": "ALTA generation output",
+      "source_path": "$ALTA_ROOT/res/ans3-gpt-v2-final-keyed.json",
       "size_bytes": 1490390,
       "sha256": "12bc3381d8c8726ef7a59f3c2a77bfba54bc95c9ea0e28107d1dfc282973d40d"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_baseline__judge_qwen.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_baseline__judge_qwen.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge1-qwen-qwen.json",
+      "source_path": "$ALTA_ROOT/res/judge1-qwen-qwen.json",
       "size_bytes": 1749814,
       "sha256": "8954f1d34341c76aab81383f6c2f4d9eff69bfb5843e7d22886d607e187e0175"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_bdi__judge_qwen.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_bdi__judge_qwen.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge2-qwen-qwen.json",
+      "source_path": "$ALTA_ROOT/res/judge2-qwen-qwen.json",
       "size_bytes": 2492193,
       "sha256": "d8c180f3e2d7d6434ffbbbcc1ed74e76e0ff4a4c5254fdd2acb26e897b1809b1"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_crible__judge_qwen.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_crible__judge_qwen.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge3-prismv2-qwen-gold.json",
+      "source_path": "$ALTA_ROOT/res/judge3-prismv2-qwen-gold.json",
       "size_bytes": 2680390,
       "sha256": "6d1de0a4a221a578cb023a4ac87eb5c24947b75760d571a2d6737ba7795137bf"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_baseline__judge_gpt.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_baseline__judge_gpt.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge1-gpt-qwen.json",
+      "source_path": "$ALTA_ROOT/res/judge1-gpt-qwen.json",
       "size_bytes": 1716342,
       "sha256": "ef6cf784db5af7b98f0742c812150de8e8b060338243564e85224af75b79a921"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_bdi__judge_gpt.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_bdi__judge_gpt.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge2-gpt-qwen.json",
+      "source_path": "$ALTA_ROOT/res/judge2-gpt-qwen.json",
       "size_bytes": 2460955,
       "sha256": "d05b9a3659134d836fe4ccdafec98c8355050515889bd4b6338fd3fec8e0a20f"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_crible__judge_gpt.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_crible__judge_gpt.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge3-prismv2-gpt-gold.json",
+      "source_path": "$ALTA_ROOT/res/judge3-prismv2-gpt-gold.json",
       "size_bytes": 2635390,
       "sha256": "046aa9f64a03bcff0e18faa6f365ecbfbbe0f8d227b489a6de28ac9ec509fe1f"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_baseline__judge_gemma.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_baseline__judge_gemma.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge1-gemma-qwen.json",
+      "source_path": "$ALTA_ROOT/res/judge1-gemma-qwen.json",
       "size_bytes": 1651699,
       "sha256": "cb8aa2afd2788627a4fe37eeb36f7e2bcf1cd03c344d509efe079a98360f76aa"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_bdi__judge_gemma.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_bdi__judge_gemma.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge2-gemma-qwen.json",
+      "source_path": "$ALTA_ROOT/res/judge2-gemma-qwen.json",
       "size_bytes": 2395108,
       "sha256": "3992fb636b58c2008b72ed601977194f1520e9beccd1ce99f96fc07ded0680d0"
     },
     {
-      "path": "pricai/judgments/informed/generator_qwen__condition_crible__judge_gemma.json",
+      "path": "alta/judgments/informed/generator_qwen__condition_crible__judge_gemma.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge3-prismv2-gemma-local-gold.json",
+      "source_path": "$ALTA_ROOT/res/judge3-prismv2-gemma-local-gold.json",
       "size_bytes": 2600552,
       "sha256": "7eed6a333271ee6d0fd6e3590c409dce4392d0a8ecbd70ae805cebe12244a132"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_baseline__judge_qwen.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_baseline__judge_qwen.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge1-qwen-gpt.json",
+      "source_path": "$ALTA_ROOT/res/judge1-qwen-gpt.json",
       "size_bytes": 1490462,
       "sha256": "6d4c11f337972b7513f047929aaa4ed2bd8b23a1c05083cee4be2cf3697fcc30"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_bdi__judge_qwen.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_bdi__judge_qwen.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge2-qwen-gpt.json",
+      "source_path": "$ALTA_ROOT/res/judge2-qwen-gpt.json",
       "size_bytes": 1918605,
       "sha256": "568e3b6d0f77bd53706658a94d5713c2b8f8973bdd3a1e2f655e22c41e5ead4d"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_crible__judge_qwen.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_crible__judge_qwen.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge3-prismv2-qwen-gpt-local-gold.json",
+      "source_path": "$ALTA_ROOT/res/judge3-prismv2-qwen-gpt-local-gold.json",
       "size_bytes": 1877178,
       "sha256": "d7d1dae61fbb43639a707bb63848c0064a77ac29f38bfb8780402edb631d0e78"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_baseline__judge_gpt.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_baseline__judge_gpt.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge1-gpt-gpt.json",
+      "source_path": "$ALTA_ROOT/res/judge1-gpt-gpt.json",
       "size_bytes": 1457102,
       "sha256": "1b145d3e13329cf9257e1b0a746c23d79f408b7de673135ad739343e3b448ed7"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_bdi__judge_gpt.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_bdi__judge_gpt.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge2-gpt-gpt.json",
+      "source_path": "$ALTA_ROOT/res/judge2-gpt-gpt.json",
       "size_bytes": 1894647,
       "sha256": "44df8e5b867b72365b2cdd97003bbf5485a5cf2a0182ee2361454e0eba857647"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_crible__judge_gpt.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_crible__judge_gpt.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge3-prismv2-gpt-gpt-gold.json",
+      "source_path": "$ALTA_ROOT/res/judge3-prismv2-gpt-gpt-gold.json",
       "size_bytes": 1851256,
       "sha256": "dc81828146b087c07a91ec0789dcd6a8d515649f77d3ef8dbdde9f9017544266"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_baseline__judge_gemma.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_baseline__judge_gemma.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge1-gemma-gpt.json",
+      "source_path": "$ALTA_ROOT/res/judge1-gemma-gpt.json",
       "size_bytes": 1393839,
       "sha256": "d673665cb12172acec21983b09056207200572c3c193440d49a2d358a5d3629b"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_bdi__judge_gemma.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_bdi__judge_gemma.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge2-gemma-gpt.json",
+      "source_path": "$ALTA_ROOT/res/judge2-gemma-gpt.json",
       "size_bytes": 1836120,
       "sha256": "71abae9a435630348bf627890fe436a377c9f86b9f38a43f02bc68c643c6ab85"
     },
     {
-      "path": "pricai/judgments/informed/generator_gpt__condition_crible__judge_gemma.json",
+      "path": "alta/judgments/informed/generator_gpt__condition_crible__judge_gemma.json",
       "role": "reference-informed LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/judge3-prismv2-gemma-gpt-local-gold.json",
+      "source_path": "$ALTA_ROOT/res/judge3-prismv2-gemma-gpt-local-gold.json",
       "size_bytes": 1803318,
       "sha256": "3bdb68aa1c89833765d78afe98f8ba8433bda601f8e466523db35397eec5f72c"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_baseline__judge_qwen.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_baseline__judge_qwen.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-baseline-qwen.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-baseline-qwen.json",
       "size_bytes": 263977,
       "sha256": "f7806a474de6f4f4e2d38d7aa72bf4678ab46c5a0eec7f11af50f19e484905d1"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_baseline__judge_gpt.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_baseline__judge_gpt.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-baseline-gpt.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-baseline-gpt.json",
       "size_bytes": 229568,
       "sha256": "a01b0ea8f1c68a4558ba796274df6a6a3355d4f64d911438b36a76fc75750967"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_baseline__judge_gemma.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_baseline__judge_gemma.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-baseline-gemma.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-baseline-gemma.json",
       "size_bytes": 223927,
       "sha256": "7347be63f96d6f0d586f25cdccb72a9b23578e3fe57b4a0be0965a1953985514"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_bdi__judge_qwen.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_bdi__judge_qwen.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-bdi-qwen.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-bdi-qwen.json",
       "size_bytes": 265009,
       "sha256": "6549e0767063c48011aee9574538339a2263a88a71c4bf0d449f7be119351081"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_bdi__judge_gpt.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_bdi__judge_gpt.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-bdi-gpt.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-bdi-gpt.json",
       "size_bytes": 231007,
       "sha256": "59525b62cea3042d5b64e7197480ad755334ff13e878a28d3d05afa55bd2b29e"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_bdi__judge_gemma.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_bdi__judge_gemma.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-bdi-gemma.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-bdi-gemma.json",
       "size_bytes": 222327,
       "sha256": "66114547560c3bc7a1acc9ea1bfb32d82d962ecbffff72b953139e3003991b3b"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_crible__judge_qwen.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_crible__judge_qwen.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-crible-qwen.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-crible-qwen.json",
       "size_bytes": 258533,
       "sha256": "e510bf023dc1d59e454ce27c1a3f59b20e034d6b0f206d6487e3761b1bf5ab4d"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_crible__judge_gpt.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_crible__judge_gpt.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-crible-gpt.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-crible-gpt.json",
       "size_bytes": 225630,
       "sha256": "aedbef59dc3c5980c38072923a7de67c96fb7d891963257d3448a0e7c9091f99"
     },
     {
-      "path": "pricai/judgments/blind/generator_qwen__condition_crible__judge_gemma.json",
+      "path": "alta/judgments/blind/generator_qwen__condition_crible__judge_gemma.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-qwen-crible-gemma.json",
+      "source_path": "$ALTA_ROOT/res/blind-qwen-crible-gemma.json",
       "size_bytes": 223007,
       "sha256": "4c6065cf9a004cde8345fc426c568915eee071d39aa5e8e01671a61cb0950077"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_baseline__judge_qwen.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_baseline__judge_qwen.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-baseline-qwen.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-baseline-qwen.json",
       "size_bytes": 262091,
       "sha256": "6ed440cc3e46e313f5551097b47db2bbb5e78d09e13a629b1a66d14e731df420"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_baseline__judge_gpt.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_baseline__judge_gpt.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-baseline-gpt.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-baseline-gpt.json",
       "size_bytes": 223157,
       "sha256": "582baaa1965783aa12bf697475bc87e47d99a4e92255956ccd8f4eed55fb18e6"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_baseline__judge_gemma.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_baseline__judge_gemma.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-baseline-gemma.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-baseline-gemma.json",
       "size_bytes": 221301,
       "sha256": "0d5361e331c386fc9dd0528c78c26ed1ff37b1649112c10c725438fa62f96a67"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_bdi__judge_qwen.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_bdi__judge_qwen.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-bdi-qwen.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-bdi-qwen.json",
       "size_bytes": 254061,
       "sha256": "433029caee4d54ab24444fb5e65bd7b9b8735e593af8a1ae287ed089bc0e37d5"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_bdi__judge_gpt.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_bdi__judge_gpt.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-bdi-gpt.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-bdi-gpt.json",
       "size_bytes": 221292,
       "sha256": "90ffddb5652df01d711cdc01baec34e5c9bdc56f2dde6c3148b3f557c47471fb"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_bdi__judge_gemma.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_bdi__judge_gemma.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-bdi-gemma.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-bdi-gemma.json",
       "size_bytes": 221255,
       "sha256": "d39e2236fbb4bec81497e24e499422e431739ae4973ba893c895c563204bb728"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_crible__judge_qwen.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_crible__judge_qwen.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-crible-qwen.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-crible-qwen.json",
       "size_bytes": 255873,
       "sha256": "2fd200eb2a557dd97c9c00b795d39a346b298988eadfb34c95a4135209af3f90"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_crible__judge_gpt.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_crible__judge_gpt.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-crible-gpt.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-crible-gpt.json",
       "size_bytes": 222080,
       "sha256": "8a38649c65ba0e1280479a8bfd645326e07af0921104499bd57d2096a2aeff85"
     },
     {
-      "path": "pricai/judgments/blind/generator_gpt__condition_crible__judge_gemma.json",
+      "path": "alta/judgments/blind/generator_gpt__condition_crible__judge_gemma.json",
       "role": "reference-category-blind LLM judgment",
-      "source_path": "/home/zw/PRICAI/res/blind-gpt-crible-gemma.json",
+      "source_path": "$ALTA_ROOT/res/blind-gpt-crible-gemma.json",
       "size_bytes": 223247,
       "sha256": "92011de20eec9940c1a75718e0092bd2be580dba0680b59f2f011e886c555220"
     },
     {
-      "path": "pricai/data/quac_238_items_47_clusters.json",
-      "role": "PRICAI diagnostic input and gold metadata",
-      "source_path": "/home/zw/PRICAI/data/data4.json",
+      "path": "alta/data/quac_238_items_47_clusters.json",
+      "role": "ALTA diagnostic input and gold metadata",
+      "source_path": "$ALTA_ROOT/data/data4.json",
       "size_bytes": 293251,
       "sha256": "afcff32c51516e5de41379b2085387acdec0b1f00c0c0da9a3bcc5f53f5fae60"
     },
     {
-      "path": "pricai/metadata/classification_and_informed_evaluation_summary.json",
-      "role": "PRICAI analysis metadata",
-      "source_path": "/home/zw/PRICAI/data/prism_v2_experiment_summary.json",
+      "path": "alta/metadata/classification_and_informed_evaluation_summary.json",
+      "role": "ALTA analysis metadata",
+      "source_path": "$ALTA_ROOT/data/prism_v2_experiment_summary.json",
       "size_bytes": 30479,
       "sha256": "f32e709409527c02e656dd18f277ab3c3f57e912723454289e5e777cb45e2fdc"
     },
     {
-      "path": "pricai/metadata/blind_evaluation_summary.json",
-      "role": "PRICAI analysis metadata",
-      "source_path": "/home/zw/PRICAI/data/blind_response_evaluation_summary.json",
+      "path": "alta/metadata/blind_evaluation_summary.json",
+      "role": "ALTA analysis metadata",
+      "source_path": "$ALTA_ROOT/data/blind_response_evaluation_summary.json",
       "size_bytes": 18282,
       "sha256": "98ae75a0e89a778bb5476c20ea7e1057f9fbe7f787168ab89b7cc9d618b2982d"
     },
     {
-      "path": "pricai/metadata/response_fleiss_kappa.json",
-      "role": "PRICAI analysis metadata",
-      "source_path": "/home/zw/PRICAI/data/response_fleiss_kappa.json",
+      "path": "alta/metadata/response_fleiss_kappa.json",
+      "role": "ALTA analysis metadata",
+      "source_path": "$ALTA_ROOT/data/response_fleiss_kappa.json",
       "size_bytes": 2320,
       "sha256": "fd10af213895131a6a8ba8ace522c0887f33bbd353a331cdd3ddfa84712c31ff"
     },
     {
-      "path": "pricai/metadata/generation_configuration_audit.md",
-      "role": "PRICAI analysis metadata",
-      "source_path": "/home/zw/PRICAI/GENERATION_CONFIGURATION_AUDIT.md",
+      "path": "alta/metadata/generation_configuration_audit.md",
+      "role": "ALTA analysis metadata",
+      "source_path": "$ALTA_ROOT/GENERATION_CONFIGURATION_AUDIT.md",
       "size_bytes": 7735,
       "sha256": "d16d1e7512c7b7da7c8cb22c9528c4bc7ccbcefbd427bd542d36a9c921296476"
     },
     {
-      "path": "pricai/metadata/classification_and_informed_evaluation_summary.md",
-      "role": "PRICAI analysis metadata",
-      "source_path": "/home/zw/PRICAI/PRISM_v2_experiment_summary.md",
+      "path": "alta/metadata/classification_and_informed_evaluation_summary.md",
+      "role": "ALTA analysis metadata",
+      "source_path": "$ALTA_ROOT/PRISM_v2_experiment_summary.md",
       "size_bytes": 8871,
       "sha256": "f7e72e842cb19b0b9fd5c0c9372c603fefeef8faa902780a665a28a7f270607b"
     },
     {
-      "path": "pricai/metadata/blind_evaluation_summary.md",
-      "role": "PRICAI analysis metadata",
-      "source_path": "/home/zw/PRICAI/blind_response_evaluation_summary.md",
+      "path": "alta/metadata/blind_evaluation_summary.md",
+      "role": "ALTA analysis metadata",
+      "source_path": "$ALTA_ROOT/blind_response_evaluation_summary.md",
       "size_bytes": 7750,
       "sha256": "6cd42daa8e9d90339288d393bdce494fd6ad09cc44350621e17aeed449cd20f6"
     },
     {
-      "path": "pricai/metadata/response_fleiss_kappa.md",
-      "role": "PRICAI analysis metadata",
-      "source_path": "/home/zw/PRICAI/response_fleiss_kappa.md",
+      "path": "alta/metadata/response_fleiss_kappa.md",
+      "role": "ALTA analysis metadata",
+      "source_path": "$ALTA_ROOT/response_fleiss_kappa.md",
       "size_bytes": 1562,
       "sha256": "34d41368b513ed58b174c8c34a09963e7fde3c3ff4d8fd466b9756053085c3a2"
     },
     {
-      "path": "pricai/metadata/informed_crible_judge_cells/judge3-prismv2-gemma-gpt-local-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gemma-gpt-local-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "source_path": "/home/zw/PRICAI/data/judge3-prismv2-gemma-gpt-local-gold-summary.json",
+      "source_path": "$ALTA_ROOT/data/judge3-prismv2-gemma-gpt-local-gold-summary.json",
       "size_bytes": 14720,
       "sha256": "5bb9a85de0ee10f1b5ed500e4e2862d8567376585e6266170d1c8618b8ef7ee0"
     },
     {
-      "path": "pricai/metadata/informed_crible_judge_cells/judge3-prismv2-gemma-local-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gemma-local-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "source_path": "/home/zw/PRICAI/data/judge3-prismv2-gemma-local-gold-summary.json",
+      "source_path": "$ALTA_ROOT/data/judge3-prismv2-gemma-local-gold-summary.json",
       "size_bytes": 14775,
       "sha256": "8cd0b5b81982052a4729fd34233641cc9f1ab961edfc4fb9dd2f5facd87ced3b"
     },
     {
-      "path": "pricai/metadata/informed_crible_judge_cells/judge3-prismv2-gpt-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gpt-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "source_path": "/home/zw/PRICAI/data/judge3-prismv2-gpt-gold-summary.json",
+      "source_path": "$ALTA_ROOT/data/judge3-prismv2-gpt-gold-summary.json",
       "size_bytes": 14656,
       "sha256": "54b54c8b16c532a3bfca8f60fcba43e86bcd0d651f84439cbd65fc15287ad108"
     },
     {
-      "path": "pricai/metadata/informed_crible_judge_cells/judge3-prismv2-gpt-gpt-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gpt-gpt-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "source_path": "/home/zw/PRICAI/data/judge3-prismv2-gpt-gpt-gold-summary.json",
+      "source_path": "$ALTA_ROOT/data/judge3-prismv2-gpt-gpt-gold-summary.json",
       "size_bytes": 14658,
       "sha256": "a08659b12aae763858311040544913d9a112d71816fdd9f534128b9f577c7071"
     },
     {
-      "path": "pricai/metadata/informed_crible_judge_cells/judge3-prismv2-qwen-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-qwen-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "source_path": "/home/zw/PRICAI/data/judge3-prismv2-qwen-gold-summary.json",
+      "source_path": "$ALTA_ROOT/data/judge3-prismv2-qwen-gold-summary.json",
       "size_bytes": 14626,
       "sha256": "0d99d3ade9736470f0a9d1b9a7c5d8b3ca9feda7048616804581c5e3d0492709"
     },
     {
-      "path": "pricai/metadata/informed_crible_judge_cells/judge3-prismv2-qwen-gpt-local-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-qwen-gpt-local-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "source_path": "/home/zw/PRICAI/data/judge3-prismv2-qwen-gpt-local-gold-summary.json",
+      "source_path": "$ALTA_ROOT/data/judge3-prismv2-qwen-gpt-local-gold-summary.json",
       "size_bytes": 14803,
       "sha256": "4a370680863d0fcb7625d4691a483d936e25e8ce8e6a5fafe17fbc66a2198358"
     },
     {
       "path": "ablation/results/generator_qwen__condition_minus_explicit_status.json",
       "role": "matched-ablation generation output",
-      "source_path": "/home/zw/PRICAI/res/ablation_qwen_minus_explicit_status.json",
+      "source_path": "$ALTA_ROOT/res/ablation_qwen_minus_explicit_status.json",
       "size_bytes": 2173239,
       "sha256": "e85dd2d418dc4efc27f1a2e933dd76f52621d4e6cd006de85998549b5cf99de0"
     },
     {
       "path": "ablation/results/generator_qwen__condition_minus_alternative_enumeration.json",
       "role": "matched-ablation generation output",
-      "source_path": "/home/zw/PRICAI/res/ablation_qwen_minus_alternative_enumeration.json",
+      "source_path": "$ALTA_ROOT/res/ablation_qwen_minus_alternative_enumeration.json",
       "size_bytes": 2187712,
       "sha256": "f4c71523426833e0f264386f4217b9ddfe4ae4d7c9f7d59d04297e3dc614faa7"
     },
     {
       "path": "ablation/results/generator_qwen__condition_minus_gricean_cues.json",
       "role": "matched-ablation generation output",
-      "source_path": "/home/zw/PRICAI/res/ablation_qwen_minus_gricean_cues.json",
+      "source_path": "$ALTA_ROOT/res/ablation_qwen_minus_gricean_cues.json",
       "size_bytes": 2238839,
       "sha256": "b1fde1b383a15f546b996c5e9d5e62d516763678da571227b953fc7ab7d2afcd"
     },
     {
       "path": "ablation/results/generator_gpt__condition_minus_explicit_status.json",
       "role": "matched-ablation generation output",
-      "source_path": "/home/zw/PRICAI/res/ablation_gpt_minus_explicit_status.json",
+      "source_path": "$ALTA_ROOT/res/ablation_gpt_minus_explicit_status.json",
       "size_bytes": 1481125,
       "sha256": "b33780662d4b25c44be4d3041c249bda1f3db6532bb86ba5b177a67e1d8e6519"
     },
     {
       "path": "ablation/results/generator_gpt__condition_minus_alternative_enumeration.json",
       "role": "matched-ablation generation output",
-      "source_path": "/home/zw/PRICAI/res/ablation_gpt_minus_alternative_enumeration.json",
+      "source_path": "$ALTA_ROOT/res/ablation_gpt_minus_alternative_enumeration.json",
       "size_bytes": 1410094,
       "sha256": "329861f638f496bf4f884c750b4264b1ec708cc300775c31ad0b4c8770337504"
     },
     {
       "path": "ablation/results/generator_gpt__condition_minus_gricean_cues.json",
       "role": "matched-ablation generation output",
-      "source_path": "/home/zw/PRICAI/res/ablation_gpt_minus_gricean_cues.json",
+      "source_path": "$ALTA_ROOT/res/ablation_gpt_minus_gricean_cues.json",
       "size_bytes": 1493601,
       "sha256": "e4c6f73de31abd0c78433064b8bbc91321a99cc80d8cda3879de6dedbc7827d1"
     },
     {
       "path": "ablation/metadata/generator_qwen_summary.json",
       "role": "matched-ablation metadata",
-      "source_path": "/home/zw/PRICAI/data/qwen_matched_ablation_summary.json",
-      "size_bytes": 16585,
-      "sha256": "6fa3529f5ada4a8ded79c9bdfcf2469b2f6c2727e757f2ec931400d4aae9daa6"
+      "source_path": "$ALTA_ROOT/data/qwen_matched_ablation_summary.json",
+      "size_bytes": 16565,
+      "sha256": "bf0da5478c2de6228d8800d69d955ba27bff6e10f756bf59d4545ddddec96356"
     },
     {
       "path": "ablation/metadata/generator_gpt_summary.json",
       "role": "matched-ablation metadata",
-      "source_path": "/home/zw/PRICAI/data/gpt_matched_ablation_summary.json",
-      "size_bytes": 16234,
-      "sha256": "e390497ff4c28b90540c6a5b66d88d233fb76f3ceed272586431fa55e87fdaee"
+      "source_path": "$ALTA_ROOT/data/gpt_matched_ablation_summary.json",
+      "size_bytes": 16214,
+      "sha256": "b768e94544f0a7498147cfb73e47f87b4d8a0e705e11732a3f81769866a559e7"
     },
     {
       "path": "ablation/metadata/generator_qwen_summary.md",
       "role": "matched-ablation metadata",
-      "source_path": "/home/zw/PRICAI/QWEN_MATCHED_ABLATION_SUMMARY.md",
+      "source_path": "$ALTA_ROOT/QWEN_MATCHED_ABLATION_SUMMARY.md",
       "size_bytes": 2666,
       "sha256": "5fe7eb3a9dc008ded2a5d195cda4831e94b1e023ac8b77af9a3c81938fd2f41d"
     },
     {
       "path": "ablation/metadata/generator_gpt_summary.md",
       "role": "matched-ablation metadata",
-      "source_path": "/home/zw/PRICAI/GPT_MATCHED_ABLATION_SUMMARY.md",
+      "source_path": "$ALTA_ROOT/GPT_MATCHED_ABLATION_SUMMARY.md",
       "size_bytes": 2647,
       "sha256": "824e9b67c406808120bf41d84d392e3ea02d19170d8c6bead3442b2c53061102"
     },
     {
       "path": "ablation/metadata/combined_summary.md",
       "role": "matched-ablation metadata",
-      "source_path": "/home/zw/PRICAI/MATCHED_ABLATION_COMBINED_SUMMARY.md",
+      "source_path": "$ALTA_ROOT/MATCHED_ABLATION_COMBINED_SUMMARY.md",
       "size_bytes": 2272,
       "sha256": "265ec1ca9bb1a385e8071abefdc25c44d9968aa2c41ef13998e340a0fb2e2982"
     },
     {
       "path": "ablation/metadata/runbook.md",
       "role": "matched-ablation metadata",
-      "source_path": "/home/zw/PRICAI/MATCHED_ABLATION_RUNBOOK.md",
-      "size_bytes": 3458,
-      "sha256": "a4179fa182f29a1b3221b65448e48174d2d0a3c655f5b0ce3db11dc9bd2a51cc"
+      "source_path": "$ALTA_ROOT/MATCHED_ABLATION_RUNBOOK.md",
+      "size_bytes": 3448,
+      "sha256": "21a5e424bdd6e831eb907598f1da9d94386f06c3a200f62d82d7f4ed0a44125e"
     },
     {
       "path": "askbench/data/subset_ask_mind.jsonl",
@@ -616,168 +616,168 @@
     {
       "path": "askbench/results/condition_crible__subset_ask_mind.json",
       "role": "AskBench repaired CRIBLE detailed result",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/repaired_results/ask_mind/alta_crible_repaired/askbench_detailed_results.json",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/repaired_results/ask_mind/alta_crible_repaired/askbench_detailed_results.json",
       "size_bytes": 4440493,
       "sha256": "b911b51e18eafe1f6572065552bc829a4dbd2c3e674dcf2dba271f4105e0a33a"
     },
     {
       "path": "askbench/results/condition_crible__subset_ask_overconfidence.json",
       "role": "AskBench repaired CRIBLE detailed result",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/repaired_results/ask_overconfidence/alta_crible_repaired/askbench_detailed_results.json",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/repaired_results/ask_overconfidence/alta_crible_repaired/askbench_detailed_results.json",
       "size_bytes": 4111248,
       "sha256": "0956544c15d08f76bbcc68c06b9e249a25741aae92b415c9d28109aaf67e88f8"
     },
     {
       "path": "askbench/prompts/condition_crible_behavior_policy.txt",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/crible_behavior_prompt.txt",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/crible_behavior_prompt.txt",
       "size_bytes": 1581,
       "sha256": "43cb2185032a43e49792e56bf19afaa0670f7304e2c357825e7deef28d77593c"
     },
     {
       "path": "askbench/metadata/freeze_manifest.json",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/freeze_manifest.json",
-      "size_bytes": 1618,
-      "sha256": "707028bbb8c9d72e6ae9a9356b3d214d495a72d98806a7c6ceefefc197b5ae85"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/frozen_run/freeze_manifest.json",
+      "size_bytes": 1613,
+      "sha256": "c67b00720aff1481432fe10c764438fd8f6115a067466a44db042f20ffa0d235"
     },
     {
       "path": "askbench/metadata/crible_repair_manifest.json",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/repaired_results/repair_manifest.json",
-      "size_bytes": 1397,
-      "sha256": "3fa16f6dfa7ed0978afb47d48bfddcd22ef090fa9e334bca067b86d5edf826fb"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/repaired_results/repair_manifest.json",
+      "size_bytes": 1367,
+      "sha256": "e659e5c9e5feff58d7d97a4d694cadba9a0012ba7e8f0b70d9199ea29f2c3ed9"
     },
     {
       "path": "askbench/metadata/behavioral_bootstrap_summary.json",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/askbench_crible_bootstrap.json",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/askbench_crible_bootstrap.json",
       "size_bytes": 31820,
       "sha256": "e3f7f6f78c71a620f58c9645ef918a24cdc1f9f273e413a912100c8dc787bd7d"
     },
     {
       "path": "askbench/metadata/behavioral_bootstrap_summary.md",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/askbench_crible_bootstrap.md",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/askbench_crible_bootstrap.md",
       "size_bytes": 10382,
       "sha256": "1f9212cebe3becfd7236d2fdc6f4ae916bc611888e0b9fa50b1d6cede70f7587"
     },
     {
       "path": "askbench/metadata/proxy_alignment_summary.json",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/proxy_alignment_summary.json",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/proxy_alignment_summary.json",
       "size_bytes": 6697,
       "sha256": "5410899d1663fb4074dfc76950abadd9b22e2a4aeeb96f1e7b7e7676359fd4f3"
     },
     {
       "path": "askbench/metadata/proxy_alignment_summary.md",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/proxy_alignment_summary.md",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/proxy_alignment_summary.md",
       "size_bytes": 5550,
       "sha256": "1d32afdd51df789057f3d090901b54513071089ae138f16efb6faa30f71cea82"
     },
     {
       "path": "askbench/metadata/proxy_alignment_rows.jsonl",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/proxy_alignment_rows.jsonl",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/proxy_alignment_rows.jsonl",
       "size_bytes": 3302782,
       "sha256": "9f91aed2525140e32db0d8ee81ae003f6893e4a582fdbe27cc2b07764804fdce"
     },
     {
       "path": "askbench/metadata/runbook.md",
       "role": "AskBench metadata",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/README.md",
-      "size_bytes": 3196,
-      "sha256": "1ccddcad86901234bad8a6d6923feb3f015efb72a3e55a465da11ec22d6ce540"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/README.md",
+      "size_bytes": 3181,
+      "sha256": "e990607d7d74ee60c5b1a0824a94a631b643e4c1586e6d3c19f396402abcf4e5"
     },
     {
       "path": "askbench/configs/condition_plain.ini",
       "role": "AskBench frozen config",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/configs/plain.ini",
-      "size_bytes": 783,
-      "sha256": "fdb9b5fcdeac6fad6710565114e55dbf93c6ce0f2c6aec6ac7189e0e6063a25f"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/frozen_run/configs/plain.ini",
+      "size_bytes": 773,
+      "sha256": "5f8b156d949b2811846c2d147f8a0de548e216dc9301271ec5510875c65f174e"
     },
     {
       "path": "askbench/configs/condition_weak.ini",
       "role": "AskBench frozen config",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/configs/weak.ini",
-      "size_bytes": 781,
-      "sha256": "f4f1549c5b6f2f434656503d3fed86c0b0c5fce8645a760d163b126e30dac5ae"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/frozen_run/configs/weak.ini",
+      "size_bytes": 771,
+      "sha256": "c56ab34f26675d2d68a07a46caf5df820d14ec1279aa524abd6c4c232464300c"
     },
     {
       "path": "askbench/configs/condition_fata.ini",
       "role": "AskBench frozen config",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/configs/fata.ini",
-      "size_bytes": 781,
-      "sha256": "209f4536e74e0e9e6d572c39083bd7853d23a12691c23399650e23b420ba3d73"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/frozen_run/configs/fata.ini",
+      "size_bytes": 771,
+      "sha256": "0baa79bb84454a41dc16b3842445936ed84dfecbb9c3459a4d77ffdd0c22f84a"
     },
     {
       "path": "askbench/configs/condition_crible.ini",
       "role": "AskBench frozen config",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/configs/crible.ini",
-      "size_bytes": 786,
-      "sha256": "101ec41384eda6243e5e012b8da9c0411806030f42288cdc6f7d72a66142e955"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/frozen_run/configs/crible.ini",
+      "size_bytes": 776,
+      "sha256": "c2fdd272c11ec17c75538e43648545487830e6c29e6952d7b8f5213009d4de8b"
     },
     {
       "path": "askbench/configs/condition_strong.ini",
       "role": "AskBench frozen config",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/configs/strong.ini",
-      "size_bytes": 785,
-      "sha256": "199df82e24de1dd44e7e6b2fb4418ec86dbd4bb0b5e0ade0cf3bfab4ac147675"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/frozen_run/configs/strong.ini",
+      "size_bytes": 775,
+      "sha256": "e921a0bec3eb7f7d96a9d4501c2c37c8e38ed70fed7f90afebbb74a9824c6d8f"
     },
     {
       "path": "code/summarize_prism_v2_results.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/code/summarize_prism_v2_results.py",
+      "source_path": "$ALTA_ROOT/code/summarize_prism_v2_results.py",
       "size_bytes": 20459,
       "sha256": "970d375121fe76fa91dfe093ce13c5040488d20947446f55914035be7054c618"
     },
     {
       "path": "code/analyze_blind_response_eval.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/code/analyze_blind_response_eval.py",
+      "source_path": "$ALTA_ROOT/code/analyze_blind_response_eval.py",
       "size_bytes": 12727,
       "sha256": "e5e15024ce1786e84a3073f5a0dd022ec1c953bda08b722b9c8a0a62e12f3c97"
     },
     {
       "path": "code/compute_response_fleiss_kappa.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/code/compute_response_fleiss_kappa.py",
+      "source_path": "$ALTA_ROOT/code/compute_response_fleiss_kappa.py",
       "size_bytes": 6482,
       "sha256": "5d188f3a598da20bb4e6649a846d82b7f9ce50079ce2bb57f50cc75414f22b0c"
     },
     {
       "path": "code/analyze_qwen_matched_ablation.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/code/analyze_qwen_matched_ablation.py",
+      "source_path": "$ALTA_ROOT/code/analyze_qwen_matched_ablation.py",
       "size_bytes": 10827,
       "sha256": "5c5b2b6f88ee6f17033f04a9ff3b0ce68b6c46ee710ca08da1e51f2039a57db3"
     },
     {
       "path": "code/analyze_gpt_matched_ablation.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/code/analyze_gpt_matched_ablation.py",
+      "source_path": "$ALTA_ROOT/code/analyze_gpt_matched_ablation.py",
       "size_bytes": 10839,
       "sha256": "5e631596992097ea2db5f31568b0d5dc14f4d9e9dada8c349b5dac31be0cceb1"
     },
     {
       "path": "code/rebuild_gpt_full_keyed.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/code/rebuild_gpt_full_keyed.py",
+      "source_path": "$ALTA_ROOT/code/rebuild_gpt_full_keyed.py",
       "size_bytes": 2257,
       "sha256": "5fe967da084c9ba06b70e0a964be5ec9106bcba510076b43064ebc58c0b81410"
     },
     {
       "path": "code/analyze_results.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/analyze_results.py",
-      "size_bytes": 12283,
-      "sha256": "bb80182af0b0dd37d2e2e6215f9799aeb9f236cd9250d66144c54f9f5105491b"
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/analyze_results.py",
+      "size_bytes": 12263,
+      "sha256": "6c7e34eba8fb530922447a738011890ac88abc8b5e3479cdfaf36e71db3abc1a"
     },
     {
       "path": "code/analyze_proxy_alignment.py",
       "role": "analysis code",
-      "source_path": "/home/zw/PRICAI/askbench_crible_alta/analyze_proxy_alignment.py",
+      "source_path": "$ALTA_ROOT/askbench_crible_alta/analyze_proxy_alignment.py",
       "size_bytes": 16162,
       "sha256": "5899218d700e767513f43fdcd175087778d078258150009ccd883c3a80660f46"
     }
