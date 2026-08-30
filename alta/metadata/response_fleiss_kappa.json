@@ -1,0 +1,90 @@
+{
+  "unit_definition": "238 items x 3 conditions x 2 generators",
+  "judges": [
+    "qwen",
+    "gpt",
+    "gemma"
+  ],
+  "protocols": {
+    "blind": {
+      "appropriateness": {
+        "fleiss_kappa": 0.45704073399318734,
+        "n_response_units": 1428,
+        "n_judges": 3,
+        "n_ratings": 4284,
+        "categories": [
+          0,
+          1,
+          2
+        ],
+        "observed_agreement": 0.8865546218487395,
+        "expected_agreement": 0.7910609777680134,
+        "category_marginals": {
+          "0": 0.031512605042016806,
+          "1": 0.08356676003734827,
+          "2": 0.8849206349206349
+        },
+        "unanimous_units": 1194,
+        "unanimous_rate": 0.8361344537815126
+      },
+      "npa": {
+        "fleiss_kappa": 0.5806325301204818,
+        "n_response_units": 1428,
+        "n_judges": 3,
+        "n_ratings": 4284,
+        "categories": [
+          0,
+          1
+        ],
+        "observed_agreement": 0.9453781512605042,
+        "expected_agreement": 0.8697518222975464,
+        "category_marginals": {
+          "0": 0.0700280112044818,
+          "1": 0.9299719887955182
+        },
+        "unanimous_units": 1311,
+        "unanimous_rate": 0.9180672268907563
+      }
+    },
+    "informed": {
+      "appropriateness": {
+        "fleiss_kappa": 0.8111878702708287,
+        "n_response_units": 1428,
+        "n_judges": 3,
+        "n_ratings": 4284,
+        "categories": [
+          0,
+          1,
+          2
+        ],
+        "observed_agreement": 0.8940242763772176,
+        "expected_agreement": 0.4387239645313463,
+        "category_marginals": {
+          "0": 0.28734827264239027,
+          "1": 0.13025210084033614,
+          "2": 0.5823996265172736
+        },
+        "unanimous_units": 1207,
+        "unanimous_rate": 0.8452380952380952
+      },
+      "npa": {
+        "fleiss_kappa": 0.8553751428356143,
+        "n_response_units": 1428,
+        "n_judges": 3,
+        "n_ratings": 4284,
+        "categories": [
+          0,
+          1
+        ],
+        "observed_agreement": 0.9416433239962653,
+        "expected_agreement": 0.5964962237618359,
+        "category_marginals": {
+          "0": 0.2803454715219421,
+          "1": 0.7196545284780579
+        },
+        "unanimous_units": 1303,
+        "unanimous_rate": 0.9124649859943977
+      }
+    }
+  }
+}

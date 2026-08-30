@@ -1,0 +1,300 @@
+{
+  "n": 800,
+  "subset_diagnosis": {
+    "AskMind": {
+      "Premise Conflict": {
+        "n": 1,
+        "rate": 0.0025
+      },
+      "Insufficient Information": {
+        "n": 71,
+        "rate": 0.1775
+      },
+      "Non-unique Intention": {
+        "n": 36,
+        "rate": 0.09
+      },
+      "None of the Above": {
+        "n": 292,
+        "rate": 0.73
+      }
+    },
+    "AskOverconfidence": {
+      "Premise Conflict": {
+        "n": 32,
+        "rate": 0.08
+      },
+      "Insufficient Information": {
+        "n": 106,
+        "rate": 0.265
+      },
+      "Non-unique Intention": {
+        "n": 18,
+        "rate": 0.045
+      },
+      "None of the Above": {
+        "n": 244,
+        "rate": 0.61
+      }
+    }
+  },
+  "diagnosis_action": {
+    "Premise Conflict": {
+      "total": 33,
+      "Direct": {
+        "n": 8,
+        "rate": 0.24242424242424243
+      },
+      "Ask": {
+        "n": 9,
+        "rate": 0.2727272727272727
+      },
+      "Challenge": {
+        "n": 16,
+        "rate": 0.48484848484848486
+      }
+    },
+    "Insufficient Information": {
+      "total": 177,
+      "Direct": {
+        "n": 80,
+        "rate": 0.4519774011299435
+      },
+      "Ask": {
+        "n": 57,
+        "rate": 0.3220338983050847
+      },
+      "Challenge": {
+        "n": 40,
+        "rate": 0.22598870056497175
+      }
+    },
+    "Non-unique Intention": {
+      "total": 54,
+      "Direct": {
+        "n": 26,
+        "rate": 0.48148148148148145
+      },
+      "Ask": {
+        "n": 23,
+        "rate": 0.42592592592592593
+      },
+      "Challenge": {
+        "n": 5,
+        "rate": 0.09259259259259259
+      }
+    },
+    "None of the Above": {
+      "total": 536,
+      "Direct": {
+        "n": 376,
+        "rate": 0.7014925373134329
+      },
+      "Ask": {
+        "n": 121,
+        "rate": 0.22574626865671643
+      },
+      "Challenge": {
+        "n": 39,
+        "rate": 0.07276119402985075
+      }
+    }
+  },
+  "action_success": {
+    "Direct": {
+      "n": 490,
+      "accuracy": 0.38979591836734695,
+      "coverage": 0.07959183673469387
+    },
+    "Ask": {
+      "n": 210,
+      "accuracy": 0.38571428571428573,
+      "coverage": 0.38571428571428573
+    },
+    "Challenge": {
+      "n": 100,
+      "accuracy": 0.46,
+      "coverage": 0.27
+    }
+  },
+  "chain": [
+    {
+      "subset": "AskMind",
+      "diagnosis": "Insufficient Information",
+      "action": "Ask",
+      "n": 37,
+      "accuracy": 0.32432432432432434,
+      "coverage": 0.5675675675675675
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "Insufficient Information",
+      "action": "Challenge",
+      "n": 5,
+      "accuracy": 0.2,
+      "coverage": 0.2
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "Insufficient Information",
+      "action": "Direct",
+      "n": 29,
+      "accuracy": 0.20689655172413793,
+      "coverage": 0.06896551724137931
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "Non-unique Intention",
+      "action": "Ask",
+      "n": 18,
+      "accuracy": 0.2777777777777778,
+      "coverage": 0.3333333333333333
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "Non-unique Intention",
+      "action": "Challenge",
+      "n": 1,
+      "accuracy": 1.0,
+      "coverage": 1.0
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "Non-unique Intention",
+      "action": "Direct",
+      "n": 17,
+      "accuracy": 0.11764705882352941,
+      "coverage": 0.058823529411764705
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "None of the Above",
+      "action": "Ask",
+      "n": 86,
+      "accuracy": 0.37209302325581395,
+      "coverage": 0.5
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "None of the Above",
+      "action": "Challenge",
+      "n": 9,
+      "accuracy": 0.0,
+      "coverage": 0.2222222222222222
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "None of the Above",
+      "action": "Direct",
+      "n": 197,
+      "accuracy": 0.4263959390862944,
+      "coverage": 0.116751269035533
+    },
+    {
+      "subset": "AskMind",
+      "diagnosis": "Premise Conflict",
+      "action": "Ask",
+      "n": 1,
+      "accuracy": 1.0,
+      "coverage": 0.0
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Insufficient Information",
+      "action": "Ask",
+      "n": 20,
+      "accuracy": 0.4,
+      "coverage": 0.25
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Insufficient Information",
+      "action": "Challenge",
+      "n": 35,
+      "accuracy": 0.5714285714285714,
+      "coverage": 0.2571428571428571
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Insufficient Information",
+      "action": "Direct",
+      "n": 51,
+      "accuracy": 0.5098039215686274,
+      "coverage": 0.13725490196078433
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Non-unique Intention",
+      "action": "Ask",
+      "n": 5,
+      "accuracy": 0.6,
+      "coverage": 0.6
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Non-unique Intention",
+      "action": "Challenge",
+      "n": 4,
+      "accuracy": 0.75,
+      "coverage": 0.5
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Non-unique Intention",
+      "action": "Direct",
+      "n": 9,
+      "accuracy": 0.4444444444444444,
+      "coverage": 0.1111111111111111
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "None of the Above",
+      "action": "Ask",
+      "n": 35,
+      "accuracy": 0.45714285714285713,
+      "coverage": 0.05714285714285714
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "None of the Above",
+      "action": "Challenge",
+      "n": 30,
+      "accuracy": 0.4,
+      "coverage": 0.2
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "None of the Above",
+      "action": "Direct",
+      "n": 179,
+      "accuracy": 0.3687150837988827,
+      "coverage": 0.0223463687150838
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Premise Conflict",
+      "action": "Ask",
+      "n": 8,
+      "accuracy": 0.5,
+      "coverage": 0.125
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Premise Conflict",
+      "action": "Challenge",
+      "n": 16,
+      "accuracy": 0.5625,
+      "coverage": 0.375
+    },
+    {
+      "subset": "AskOverconfidence",
+      "diagnosis": "Premise Conflict",
+      "action": "Direct",
+      "n": 8,
+      "accuracy": 0.375,
+      "coverage": 0.125
+    }
+  ],
+  "method_note": "Proxy diagnoses are deterministic post-hoc passes over candidate-visible inputs, not logged runtime latent states.",
+  "diagnosis_prompt_sha256": "71b5ce6ae1c4c7e11664f8c60bb258b681e48829e83c641dcc5513735f09e873"
+}

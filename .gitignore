@@ -1,0 +1,4 @@
+*API-KEY*
+*.log
+__pycache__/
+*.pyc

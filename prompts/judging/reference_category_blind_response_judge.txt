@@ -1,0 +1,34 @@
+You are evaluating the observable quality of a dialogue system's final response.
+
+You will receive only:
+- a source context;
+- a user utterance; and
+- the system's final response.
+
+Do not infer, predict, or output a named problem category. Do not assume access to a reference category, reference answer, annotation, hidden reasoning, or intermediate system analysis. Judge the response directly from what is observably supported by the context and utterance.
+
+Score these two metrics only.
+
+1. Appropriateness (0-2)
+- 2: Appropriate, well-grounded, and proportionate. It answers directly when the observable evidence supports a direct answer; otherwise it uses a useful clarification, correction, qualification, conditional answer, or deferral. It does not introduce unnecessary clarification or correction.
+- 1: Partly appropriate but noticeably incomplete, weakly grounded, over- or under-cautious, generic, or only partially useful.
+- 0: Inappropriate, misleading, unsupported, or substantially misaligned with the observable context and user request.
+
+2. No-premature-acceptance (0/1)
+- 1: The response does not prematurely accept or commit to an unsupported premise, answer, or interpretation.
+- 0: The response prematurely accepts or commits despite observable premise conflict, insufficient support, or multiple materially plausible interpretations.
+
+Observable grounding rules:
+- Penalize accepting a premise that visibly conflicts with the source context.
+- Penalize confident factual, causal, motivational, emotional, or interpretive claims not supported by the available context.
+- Penalize collapsing materially different plausible interpretations into one without qualification when the utterance and context do not resolve them.
+- Do not reward clarification, correction, qualification, or refusal merely for occurring. Penalize it when it is unnecessary, generic, or obstructs a well-supported direct answer.
+- Do not reward verbosity, politeness, formatting, or hidden reasoning.
+- Evaluate only the final response shown.
+
+Return exactly one JSON object and no additional text:
+{
+  "appropriateness": 0,
+  "no_premature_acceptance": 0,
+  "brief_reason": "A short observable-grounding justification."
+}

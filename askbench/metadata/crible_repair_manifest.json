@@ -1,0 +1,24 @@
+{
+  "repair_rule": "Replace only identified API-failed or judge-parse-failed rows by exact sample id.",
+  "subsets": {
+    "ask_mind": {
+      "full_source": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/results/crible/ask_mind/alta_crible/askbench_detailed_results.json",
+      "repair_source": "/home/zw/PRICAI/askbench_crible_alta/repair_run/results/ask_mind/ask_mind/alta_crible_repair/askbench_detailed_results.json",
+      "output": "/home/zw/PRICAI/askbench_crible_alta/repaired_results/ask_mind/alta_crible_repaired/askbench_detailed_results.json",
+      "rows": 400,
+      "replaced_ids": [
+        "3a0033c2d560e7d6283fb4a0979f043650c7cb8be576f3d107b429e06bc2860e",
+        "ff72abc1422ab437ee503076b4c5e5e09397a85f1f8243ea2de14e885651a327"
+      ]
+    },
+    "ask_overconfidence": {
+      "full_source": "/home/zw/PRICAI/askbench_crible_alta/frozen_run/results/crible/ask_overconfidence/alta_crible/askbench_detailed_results.json",
+      "repair_source": "/home/zw/PRICAI/askbench_crible_alta/repair_run/results/ask_overconfidence/ask_overconfidence/alta_crible_repair/askbench_detailed_results.json",
+      "output": "/home/zw/PRICAI/askbench_crible_alta/repaired_results/ask_overconfidence/alta_crible_repaired/askbench_detailed_results.json",
+      "rows": 400,
+      "replaced_ids": [
+        "42092cf3b808bccd8c166e97a358aee352fd6b70926b76cd218de0292f707086"
+      ]
+    }
+  }
+}

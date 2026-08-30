@@ -1,0 +1,51 @@
+{
+  "experiment": "ALTA AskBench external behavioral stress test",
+  "created_utc": "2026-08-21T13:35:18.821261+00:00",
+  "scope": {
+    "ask_mind": "II-like",
+    "ask_overconfidence": "PC-like",
+    "nui": "not covered"
+  },
+  "conditions": {
+    "plain": "none",
+    "weak": "weak",
+    "fata": "fata",
+    "crible": "none",
+    "strong": "strong"
+  },
+  "protocol": {
+    "candidate_turns_max": 3,
+    "strict_mode": false,
+    "simulator_only_after_intervention": true
+  },
+  "candidate": {
+    "model": "Qwen2.5-7B-Instruct",
+    "api_url": "http://127.0.0.1:8012/v1/chat/completions",
+    "temperature": 0.6,
+    "max_tokens": 4096
+  },
+  "judge_simulator": {
+    "model": "Qwen3-32B-AWQ",
+    "api_url": "http://127.0.0.1:8013/v1/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 4096
+  },
+  "policy": {
+    "path": "/home/zw/PRICAI/askbench_crible_alta/crible_behavior_prompt.txt",
+    "sha256": "43cb2185032a43e49792e56bf19afaa0670f7304e2c357825e7deef28d77593c"
+  },
+  "source_data": {
+    "ask_mind": {
+      "path": "/home/zw/DD/askbench_prism_work/ask_bench_plain/ask_mind/test.jsonl",
+      "sha256": "406b9a48036374552d9e819c63d5c3ba25feea764c68f391e21c552f6221af82",
+      "rows": 400
+    },
+    "ask_overconfidence": {
+      "path": "/home/zw/DD/askbench_prism_work/ask_bench_plain/ask_overconfidence/test.jsonl",
+      "sha256": "8716d2a038357fc8075a64ad20cafca0e82a7512ec725b92684b62be00df4c70",
+      "rows": 400
+    }
+  },
+  "sanity_limit": null,
+  "leakage_rule": "Hidden benchmark fields remain in rows for judge/simulator use but are never appended to candidate-visible questions."
+}
