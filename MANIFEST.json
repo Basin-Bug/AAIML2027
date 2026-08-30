@@ -2,7 +2,7 @@
   "artifact": "CRIBLE ALTA English experiments",
   "created_utc": "2026-08-30T03:49:53.001968+00:00",
   "file_count_excluding_indexes": 110,
-  "total_size_bytes_excluding_indexes": 106356147,
+  "total_size_bytes_excluding_indexes": 106355151,
   "notes": {
     "language": "English only",
     "alta_units": "238 items in 47 source-passage clusters",
@@ -92,8 +92,8 @@
     {
       "path": "alta/generations/generator_gpt__condition_crible.json",
       "role": "ALTA generation output",
-      "size_bytes": 1490390,
-      "sha256": "12bc3381d8c8726ef7a59f3c2a77bfba54bc95c9ea0e28107d1dfc282973d40d"
+      "size_bytes": 1490258,
+      "sha256": "bd8bc68339e05264f3fb677cc59a6556e8843686e621fcedf4b6518865564e54"
     },
     {
       "path": "alta/judgments/informed/generator_qwen__condition_baseline__judge_qwen.json",
@@ -164,8 +164,8 @@
     {
       "path": "alta/judgments/informed/generator_gpt__condition_crible__judge_qwen.json",
       "role": "reference-informed LLM judgment",
-      "size_bytes": 1877178,
-      "sha256": "d7d1dae61fbb43639a707bb63848c0064a77ac29f38bfb8780402edb631d0e78"
+      "size_bytes": 1877046,
+      "sha256": "5db8bf327639c532239df22f345763ed7dee2f53d177115f2dfcf8f6152f27aa"
     },
     {
       "path": "alta/judgments/informed/generator_gpt__condition_baseline__judge_gpt.json",
@@ -182,8 +182,8 @@
     {
       "path": "alta/judgments/informed/generator_gpt__condition_crible__judge_gpt.json",
       "role": "reference-informed LLM judgment",
-      "size_bytes": 1851256,
-      "sha256": "dc81828146b087c07a91ec0789dcd6a8d515649f77d3ef8dbdde9f9017544266"
+      "size_bytes": 1851124,
+      "sha256": "c380f9663862b944a5ca1ae3511bca1c855fb6c84e004b05f98db39c29c06569"
     },
     {
       "path": "alta/judgments/informed/generator_gpt__condition_baseline__judge_gemma.json",
@@ -200,8 +200,8 @@
     {
       "path": "alta/judgments/informed/generator_gpt__condition_crible__judge_gemma.json",
       "role": "reference-informed LLM judgment",
-      "size_bytes": 1803318,
-      "sha256": "3bdb68aa1c89833765d78afe98f8ba8433bda601f8e466523db35397eec5f72c"
+      "size_bytes": 1803186,
+      "sha256": "07150a3ffb7d578c664cf1ff8a4a56e2efad010a69a84cedeab560a8a1ec04c3"
     },
     {
       "path": "alta/judgments/blind/generator_qwen__condition_baseline__judge_qwen.json",
@@ -416,20 +416,20 @@
     {
       "path": "ablation/results/generator_gpt__condition_minus_explicit_status.json",
       "role": "matched-ablation generation output",
-      "size_bytes": 1481125,
-      "sha256": "b33780662d4b25c44be4d3041c249bda1f3db6532bb86ba5b177a67e1d8e6519"
+      "size_bytes": 1480924,
+      "sha256": "8e64a1407f64f0132df471fbec8e36cceb0181eebf370e0b0c982225ad7aed7b"
     },
     {
       "path": "ablation/results/generator_gpt__condition_minus_alternative_enumeration.json",
       "role": "matched-ablation generation output",
-      "size_bytes": 1410094,
-      "sha256": "329861f638f496bf4f884c750b4264b1ec708cc300775c31ad0b4c8770337504"
+      "size_bytes": 1409998,
+      "sha256": "c48a9e914c863279f830564c24c507436b3da65bc3b0ef1d8ec5187b09a32ce4"
     },
     {
       "path": "ablation/results/generator_gpt__condition_minus_gricean_cues.json",
       "role": "matched-ablation generation output",
-      "size_bytes": 1493601,
-      "sha256": "e4c6f73de31abd0c78433064b8bbc91321a99cc80d8cda3879de6dedbc7827d1"
+      "size_bytes": 1493430,
+      "sha256": "4edeb819205e85f8a153449abdf40b73b19b2a935e752ef1c02e09352c54ca3c"
     },
     {
       "path": "ablation/metadata/generator_qwen_summary.json",
