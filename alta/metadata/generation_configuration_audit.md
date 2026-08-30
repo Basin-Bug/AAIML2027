@@ -11,7 +11,7 @@ This audit covers the six final response files used in the main experiment:
 
 | Item | Qwen Baseline / BDI | Qwen CRIBLE | GPT Baseline / BDI | GPT CRIBLE |
 |---|---|---|---|---|
-| Exact model ID | Output metadata and scripts: `Qwen/Qwen3.5-9B` | Local HF snapshot: `/home/zw/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a` (repo `Qwen/Qwen3.5-9B`, revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`) | Output metadata: `gpt-5.4-mini` | Script and output metadata: `gpt-5.4-mini` |
+| Exact model ID | Output metadata and scripts: `Qwen/Qwen3.5-9B` | Local HF snapshot: `Qwen/Qwen3.5-9B (revision c202236235762e1c871ad0ccb60c8ee5ba337b9a)` (repo `Qwen/Qwen3.5-9B`, revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`) | Output metadata: `gpt-5.4-mini` | Script and output metadata: `gpt-5.4-mini` |
 | Temperature | Not used because `do_sample=False` | Not used because `do_sample=False` | Not explicitly set in the API request; service default | Not explicitly set in the API request; service default |
 | `top_p` | Not used because `do_sample=False` | Not used because `do_sample=False` | Not explicitly set; service default | Not explicitly set; service default |
 | Seed | Not set; greedy decoding | Not set; greedy decoding | Not set | Not set |
@@ -53,7 +53,7 @@ Recommended reporting: state the confirmed model ID and mark the unrecoverable G
 
 ## Current Artifact Runtime
 
-These are the versions currently installed in `/home/zw/DD/.venv`; they are **not proven historical run versions** for the June outputs:
+These are the versions currently installed in `<VENV>`; they are **not proven historical run versions** for the June outputs:
 
 | Component | Version |
 |---|---|

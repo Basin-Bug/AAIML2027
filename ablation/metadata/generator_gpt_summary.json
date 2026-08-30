@@ -4,10 +4,10 @@
   "seed": 20260821,
   "delta_direction": "ablation minus Full CRIBLE",
   "files": {
-    "Full CRIBLE": "$ALTA_ROOT/res/ans3-gpt-v2-final-keyed.json",
-    "- Explicit Status": "$ALTA_ROOT/res/ablation_gpt_minus_explicit_status.json",
-    "- Alternative Enumeration": "$ALTA_ROOT/res/ablation_gpt_minus_alternative_enumeration.json",
-    "- Gricean Cues": "$ALTA_ROOT/res/ablation_gpt_minus_gricean_cues.json"
+    "Full CRIBLE": "<ARTIFACT_ROOT>/res/ans3-gpt-v2-final-keyed.json",
+    "- Explicit Status": "<ARTIFACT_ROOT>/res/ablation_gpt_minus_explicit_status.json",
+    "- Alternative Enumeration": "<ARTIFACT_ROOT>/res/ablation_gpt_minus_alternative_enumeration.json",
+    "- Gricean Cues": "<ARTIFACT_ROOT>/res/ablation_gpt_minus_gricean_cues.json"
   },
   "format_audit": {
     "Full CRIBLE": {

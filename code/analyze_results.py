@@ -15,32 +15,19 @@ from pathlib import Path
 from statistics import mean
 from typing import Dict, Iterable, List, Mapping, Sequence, Tuple
 
-ROOT = Path("/home/zw/DD/askbench_prism_work")
-DEFAULT_JSON = Path("$ALTA_ROOT/askbench_crible_alta/askbench_crible_bootstrap.json")
-DEFAULT_MD = Path("$ALTA_ROOT/askbench_crible_alta/askbench_crible_bootstrap.md")
+ARTIFACT_ROOT = Path(__file__).resolve().parents[1]
+RESULTS_ROOT = ARTIFACT_ROOT / "askbench" / "results"
+DEFAULT_JSON = ARTIFACT_ROOT / "askbench" / "askbench_crible_bootstrap.json"
+DEFAULT_MD = ARTIFACT_ROOT / "askbench" / "askbench_crible_bootstrap.md"
 
 SYSTEM_PATHS = {
-    "plain": {
-        "ask_mind": ROOT / "askbench_behavior_results_plain2_repaired_20260802/ask_mind/plain_baseline_repaired/askbench_detailed_results.json",
-        "ask_overconfidence": ROOT / "askbench_behavior_results_plain2_repaired_20260802/ask_overconfidence/plain_baseline_repaired/askbench_detailed_results.json",
-    },
-    "weak": {
-        "ask_mind": ROOT / "askbench_behavior_results_weak_repaired_20260803/ask_mind/weak_guidance_repaired/askbench_detailed_results.json",
-        "ask_overconfidence": ROOT / "askbench_behavior_results_weak_repaired_20260803/ask_overconfidence/weak_guidance_repaired/askbench_detailed_results.json",
-    },
-    "fata": {
-        "ask_mind": ROOT / "askbench_behavior_results_fata_repaired_20260802_v2/ask_mind/fata_guidance_repaired/askbench_detailed_results.json",
-        "ask_overconfidence": ROOT / "askbench_behavior_results_fata_repaired_20260802_v2/ask_overconfidence/fata_guidance_repaired/askbench_detailed_results.json",
-    },
-    "crible": {
-        "ask_mind": Path("$ALTA_ROOT/askbench_crible_alta/repaired_results/ask_mind/alta_crible_repaired/askbench_detailed_results.json"),
-        "ask_overconfidence": Path("$ALTA_ROOT/askbench_crible_alta/repaired_results/ask_overconfidence/alta_crible_repaired/askbench_detailed_results.json"),
-    },
-    "strong": {
-        "ask_mind": ROOT / "askbench_behavior_results_strong_repaired_20260803/ask_mind/strong_guidance_repaired/askbench_detailed_results.json",
-        "ask_overconfidence": ROOT / "askbench_behavior_results_strong_repaired_20260803/ask_overconfidence/strong_guidance_repaired/askbench_detailed_results.json",
-    },
+    condition: {
+        subset: RESULTS_ROOT / f"condition_{condition}__subset_{subset}.json"
+        for subset in ("ask_mind", "ask_overconfidence")
+    }
+    for condition in ("plain", "weak", "fata", "crible", "strong")
 }
+
 
 METRICS = ["accuracy", "coverage", "ask_rate", "unq_rate", "score"]
 SUBSETS = ["ask_mind", "ask_overconfidence", "combined"]

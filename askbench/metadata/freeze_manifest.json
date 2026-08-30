@@ -31,17 +31,17 @@
     "max_tokens": 4096
   },
   "policy": {
-    "path": "$ALTA_ROOT/askbench_crible_alta/crible_behavior_prompt.txt",
+    "path": "<ARTIFACT_ROOT>/askbench/crible_behavior_prompt.txt",
     "sha256": "43cb2185032a43e49792e56bf19afaa0670f7304e2c357825e7deef28d77593c"
   },
   "source_data": {
     "ask_mind": {
-      "path": "/home/zw/DD/askbench_prism_work/ask_bench_plain/ask_mind/test.jsonl",
+      "path": "askbench/data/subset_ask_mind.jsonl",
       "sha256": "406b9a48036374552d9e819c63d5c3ba25feea764c68f391e21c552f6221af82",
       "rows": 400
     },
     "ask_overconfidence": {
-      "path": "/home/zw/DD/askbench_prism_work/ask_bench_plain/ask_overconfidence/test.jsonl",
+      "path": "askbench/data/subset_ask_overconfidence.jsonl",
       "sha256": "8716d2a038357fc8075a64ad20cafca0e82a7512ec725b92684b62be00df4c70",
       "rows": 400
     }

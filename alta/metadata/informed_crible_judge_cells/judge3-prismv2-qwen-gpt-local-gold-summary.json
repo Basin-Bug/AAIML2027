@@ -1,7 +1,7 @@
 {
   "input_path": "res/ans3-gpt-v2-final.json",
   "output_path": "res/judge3-prismv2-qwen-gpt-local-gold.json",
-  "model_id": "/data/huggingface_cache/hub/models--Qwen--Qwen3.5-27B/snapshots/fc05daec18b0a78c049392ed2e771dde82bdf654",
+  "model_id": "Qwen/Qwen3.5-27Bdaec18b0a78c049392ed2e771dde82bdf654",
   "classification_stats": {
     "total": 238,
     "correct": 163,
