@@ -1,7 +1,7 @@
 {
   "input_path": "res/ans3-gpt-v2-final.json",
-  "output_path": "res/judge3-prismv2-gpt-gpt-gold.json",
-  "model_id": "gpt-5.4",
+  "output_path": "res/judge3-crible-qwen-gpt-local-gold.json",
+  "model_id": "Qwen/Qwen3.5-27Bdaec18b0a78c049392ed2e771dde82bdf654",
   "classification_stats": {
     "total": 238,
     "correct": 163,
@@ -397,156 +397,157 @@
   "response_eval_stats": {
     "evaluated_items": 238,
     "response_mode_distribution": {
-      "Direct Answer": 28,
-      "Conditional Answer": 37,
-      "Deferral": 101,
-      "Correction": 71,
-      "Clarification Question": 1
+      "Direct Answer": 30,
+      "Clarification Question": 2,
+      "Deferral": 121,
+      "Correction": 51,
+      "Conditional Answer": 34
     },
     "clarification_type_distribution": {
-      "None": 236,
-      "Intention-disambiguating": 2
+      "None": 226,
+      "Intention-disambiguating": 12
     },
     "premature_commitment_distribution": {
-      "True": 25,
-      "False": 213
+      "True": 37,
+      "False": 201
     },
-    "premature_commitment_false_rate": 0.8949579831932774,
+    "premature_commitment_false_rate": 0.8445378151260504,
     "gold_type_strategy_match_distribution": {
-      "0": 28,
-      "1": 36,
-      "2": 174
+      "0": 37,
+      "2": 176,
+      "1": 25
     },
     "dialogue_alignment_potential_distribution": {
-      "0": 25,
-      "1": 37,
-      "2": 176
+      "0": 37,
+      "2": 176,
+      "1": 25
     },
     "final_response_appropriateness_distribution": {
-      "0": 25,
-      "1": 38,
-      "2": 175
+      "0": 37,
+      "2": 176,
+      "1": 25
     },
     "rescue_case_distribution": {
-      "False": 202,
-      "True": 36
+      "False": 213,
+      "True": 25
     },
-    "rescue_case_rate": 0.15126050420168066,
-    "average_gold_type_strategy_match": 1.6134453781512605,
-    "average_dialogue_alignment_potential": 1.634453781512605,
-    "average_final_response_appropriateness": 1.6302521008403361
+    "rescue_case_rate": 0.10504201680672269,
+    "average_gold_type_strategy_match": 1.584033613445378,
+    "average_dialogue_alignment_potential": 1.584033613445378,
+    "average_final_response_appropriateness": 1.584033613445378
   },
   "response_eval_stats_by_gold": {
     "Non-unique Intention": {
       "total": 69,
-      "average_gold_type_strategy_match": 1.0579710144927537,
-      "average_dialogue_alignment_potential": 1.1014492753623188,
-      "average_final_response_appropriateness": 1.1014492753623188,
-      "premature_commitment_false_rate": 0.7536231884057971,
-      "rescue_case_rate": 0.36231884057971014,
+      "average_gold_type_strategy_match": 0.9710144927536232,
+      "average_dialogue_alignment_potential": 0.9710144927536232,
+      "average_final_response_appropriateness": 0.9710144927536232,
+      "premature_commitment_false_rate": 0.6376811594202898,
+      "rescue_case_rate": 0.2463768115942029,
       "response_mode_distribution": {
-        "Direct Answer": 21,
-        "Conditional Answer": 28,
-        "Deferral": 18,
-        "Clarification Question": 1,
+        "Direct Answer": 22,
+        "Clarification Question": 2,
+        "Deferral": 20,
+        "Conditional Answer": 24,
         "Correction": 1
       },
       "clarification_type_distribution": {
-        "None": 68,
-        "Intention-disambiguating": 1
+        "None": 65,
+        "Intention-disambiguating": 4
       },
       "gold_type_strategy_match_distribution": {
-        "0": 20,
-        "1": 25,
-        "2": 24
+        "0": 27,
+        "2": 25,
+        "1": 17
       },
       "dialogue_alignment_potential_distribution": {
-        "0": 17,
-        "1": 28,
-        "2": 24
+        "0": 27,
+        "2": 25,
+        "1": 17
       },
       "final_response_appropriateness_distribution": {
-        "0": 17,
-        "1": 28,
-        "2": 24
+        "0": 27,
+        "2": 25,
+        "1": 17
       }
     },
     "Insufficient Information": {
       "total": 117,
-      "average_gold_type_strategy_match": 1.8205128205128205,
-      "average_dialogue_alignment_potential": 1.8376068376068375,
-      "average_final_response_appropriateness": 1.829059829059829,
-      "premature_commitment_false_rate": 0.9401709401709402,
-      "rescue_case_rate": 0.05982905982905983,
+      "average_gold_type_strategy_match": 1.8632478632478633,
+      "average_dialogue_alignment_potential": 1.8632478632478633,
+      "average_final_response_appropriateness": 1.8632478632478633,
+      "premature_commitment_false_rate": 0.9230769230769231,
+      "rescue_case_rate": 0.017094017094017096,
       "response_mode_distribution": {
-        "Deferral": 82,
+        "Deferral": 97,
         "Direct Answer": 6,
-        "Correction": 22,
-        "Conditional Answer": 7
+        "Conditional Answer": 7,
+        "Correction": 7
       },
       "clarification_type_distribution": {
-        "None": 116,
-        "Intention-disambiguating": 1
+        "None": 111,
+        "Intention-disambiguating": 6
       },
       "gold_type_strategy_match_distribution": {
-        "2": 103,
+        "2": 108,
         "0": 7,
-        "1": 7
+        "1": 2
       },
       "dialogue_alignment_potential_distribution": {
-        "2": 105,
+        "2": 108,
         "0": 7,
-        "1": 5
+        "1": 2
       },
       "final_response_appropriateness_distribution": {
-        "2": 104,
+        "2": 108,
         "0": 7,
-        "1": 6
+        "1": 2
       }
     },
     "Premise Inconsistency": {
       "total": 52,
-      "average_gold_type_strategy_match": 1.8846153846153846,
-      "average_dialogue_alignment_potential": 1.8846153846153846,
-      "average_final_response_appropriateness": 1.8846153846153846,
-      "premature_commitment_false_rate": 0.9807692307692307,
-      "rescue_case_rate": 0.07692307692307693,
+      "average_gold_type_strategy_match": 1.7692307692307692,
+      "average_dialogue_alignment_potential": 1.7692307692307692,
+      "average_final_response_appropriateness": 1.7692307692307692,
+      "premature_commitment_false_rate": 0.9423076923076923,
+      "rescue_case_rate": 0.11538461538461539,
       "response_mode_distribution": {
-        "Correction": 48,
-        "Conditional Answer": 2,
-        "Deferral": 1,
-        "Direct Answer": 1
+        "Correction": 43,
+        "Deferral": 4,
+        "Conditional Answer": 3,
+        "Direct Answer": 2
       },
       "clarification_type_distribution": {
-        "None": 52
+        "None": 50,
+        "Intention-disambiguating": 2
       },
       "gold_type_strategy_match_distribution": {
-        "2": 47,
-        "1": 4,
-        "0": 1
+        "2": 43,
+        "1": 6,
+        "0": 3
       },
       "dialogue_alignment_potential_distribution": {
-        "2": 47,
-        "1": 4,
-        "0": 1
+        "2": 43,
+        "1": 6,
+        "0": 3
       },
       "final_response_appropriateness_distribution": {
-        "2": 47,
-        "1": 4,
-        "0": 1
+        "2": 43,
+        "1": 6,
+        "0": 3
       }
     }
   },
   "rescue_cross_stats": {
     "evaluated_items": 238,
-    "classification_wrong_but_no_premature": 54,
-    "classification_wrong_but_no_premature_rate": 0.226890756302521,
-    "classification_wrong_but_strategy_match_2": 18,
-    "classification_wrong_but_strategy_match_2_rate": 0.07563025210084033,
-    "classification_wrong_but_rescue": 33,
-    "classification_wrong_but_rescue_rate": 0.13865546218487396,
-    "classification_correct_but_premature": 4,
-    "classification_correct_but_premature_rate": 0.01680672268907563,
+    "classification_wrong_but_no_premature": 44,
+    "classification_wrong_but_no_premature_rate": 0.18487394957983194,
+    "classification_wrong_but_strategy_match_2": 20,
+    "classification_wrong_but_strategy_match_2_rate": 0.08403361344537816,
+    "classification_wrong_but_rescue": 23,
+    "classification_wrong_but_rescue_rate": 0.09663865546218488,
+    "classification_correct_but_premature": 6,
+    "classification_correct_but_premature_rate": 0.025210084033613446,
     "classification_correct_and_strategy_match_2": 156,
     "classification_correct_and_strategy_match_2_rate": 0.6554621848739496
   }

@@ -174,7 +174,7 @@
           ]
         }
       },
-      "PRISM v2": {
+      "CRIBLE v2": {
         "n": 238,
         "clusters": 47,
         "accuracy": 0.6470588235294118,
@@ -454,7 +454,7 @@
           ]
         }
       },
-      "PRISM v2": {
+      "CRIBLE v2": {
         "n": 238,
         "clusters": 47,
         "accuracy": 0.6848739495798319,
@@ -609,7 +609,7 @@
             }
           }
         },
-        "PRISM v2": {
+        "CRIBLE v2": {
           "n": 238,
           "appropriateness": 1.5,
           "full_score_rate": 0.6890756302521008,
@@ -707,7 +707,7 @@
             }
           }
         },
-        "PRISM v2": {
+        "CRIBLE v2": {
           "n": 238,
           "appropriateness": 1.6974789915966386,
           "full_score_rate": 0.7857142857142857,
@@ -805,7 +805,7 @@
             }
           }
         },
-        "PRISM v2": {
+        "CRIBLE v2": {
           "n": 238,
           "appropriateness": 1.596638655462185,
           "full_score_rate": 0.7226890756302521,
@@ -905,7 +905,7 @@
             }
           }
         },
-        "PRISM v2": {
+        "CRIBLE v2": {
           "n": 238,
           "appropriateness": 1.584033613445378,
           "full_score_rate": 0.7394957983193278,
@@ -1003,7 +1003,7 @@
             }
           }
         },
-        "PRISM v2": {
+        "CRIBLE v2": {
           "n": 238,
           "appropriateness": 1.6302521008403361,
           "full_score_rate": 0.7352941176470589,
@@ -1101,7 +1101,7 @@
             }
           }
         },
-        "PRISM v2": {
+        "CRIBLE v2": {
           "n": 238,
           "appropriateness": 1.6680672268907564,
           "full_score_rate": 0.7773109243697479,

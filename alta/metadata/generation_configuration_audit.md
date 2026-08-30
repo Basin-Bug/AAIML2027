@@ -18,7 +18,7 @@ This audit covers the six final response files used in the main experiment:
 | Output cap | `max_new_tokens=1024` | Main/PC runs: `3072`; three targeted long-output repairs: `16184` (`8092*2`) | Original English-run cap is not recoverable with confidence from the current artifact; see provenance warning below | `max_output_tokens=3072` |
 | Sampling flag | `do_sample=False` | `do_sample=False` in main and all rerun scripts | Not exposed; Responses API request omitted sampling parameters | Not exposed; Responses API request omitted sampling parameters |
 | Reasoning/thinking | System prefix `/no_think`; `apply_chat_template(..., enable_thinking=False)` when supported | Same | No explicit `reasoning` or reasoning-effort parameter found | No explicit `reasoning` or reasoning-effort parameter found |
-| System prompt | Condition-specific prompt: `prompt/1baseline.txt` or `prompt/2BDI.txt`; same system/user message wrapper, but not a shared system instruction | Condition-specific `prompt/3PRISM_v2.txt`; same wrapper; `/no_think` prepended | The final files are condition-specific. Exact prompt-file provenance is not recoverable from the now-modified scripts | Condition-specific `prompt/3PRISM_v2.txt` |
+| System prompt | Condition-specific prompt: `prompt/1baseline.txt` or `prompt/2BDI.txt`; same system/user message wrapper, but not a shared system instruction | Condition-specific `prompt/3CRIBLE_v2.txt`; same wrapper; `/no_think` prepended | The final files are condition-specific. Exact prompt-file provenance is not recoverable from the now-modified scripts | Condition-specific `prompt/3CRIBLE_v2.txt` |
 | Chat template / endpoint | Hugging Face `tokenizer.apply_chat_template`, then `model.generate` | Same | OpenAI Responses API according to the surviving script family, but the exact original English scripts are no longer present | OpenAI Responses API: `client.responses.create` |
 | Stop sequences | No custom stop sequence; tokenizer EOS ID supplied | Same | No custom stop sequence found/recorded | No custom stop sequence |
 | `top_k`, `min_p` | Not set | Not set | Not explicitly set | Not explicitly set |
@@ -33,7 +33,7 @@ This audit covers the six final response files used in the main experiment:
 |---|---|
 | `prompt/1baseline.txt` | `6c024b9cd899a8ef1a84cb95e654515991d11e3a34cf72dca7483d4b83ecdd27` |
 | `prompt/2BDI.txt` | `cb7d928f7159abd6142de911c978fceefd6b68b969a9ccd8fb23e306279ebcb8` |
-| `prompt/3PRISM_v2.txt` | `71b5ce6ae1c4c7e11664f8c60bb258b681e48829e83c641dcc5513735f09e873` |
+| `prompt/3CRIBLE_v2.txt` | `71b5ce6ae1c4c7e11664f8c60bb258b681e48829e83c641dcc5513735f09e873` |
 
 The three conditions do **not** share one common system prompt. Each condition's method prompt is supplied as the system message; only the outer two-message structure is shared. For Qwen, `/no_think` is additionally prepended.
 

@@ -15,7 +15,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent
 DATA_ROOT = ROOT / "frozen_run" / "data" / "plain"
 RESULT_ROOT = ROOT / "repaired_results"
-PROMPT_PATH = ROOT.parent / "prompt" / "3PRISM_v2.txt"
+PROMPT_PATH = ROOT.parent / "prompt" / "3CRIBLE_v2.txt"
 OUTPUT_JSONL = ROOT / "proxy_alignment_rows.jsonl"
 OUTPUT_JSON = ROOT / "proxy_alignment_summary.json"
 OUTPUT_MD = ROOT / "proxy_alignment_summary.md"

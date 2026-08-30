@@ -20,14 +20,14 @@ CONDITIONS = ["baseline", "bdi", "crible"]
 JUDGES = ["qwen", "gpt", "gemma"]
 INFORMED = {
     "qwen": {
-        "qwen": {"baseline": "judge1-qwen-qwen.json", "bdi": "judge2-qwen-qwen.json", "crible": "judge3-prismv2-qwen-gold.json"},
-        "gpt": {"baseline": "judge1-gpt-qwen.json", "bdi": "judge2-gpt-qwen.json", "crible": "judge3-prismv2-gpt-gold.json"},
-        "gemma": {"baseline": "judge1-gemma-qwen.json", "bdi": "judge2-gemma-qwen.json", "crible": "judge3-prismv2-gemma-local-gold.json"},
+        "qwen": {"baseline": "judge1-qwen-qwen.json", "bdi": "judge2-qwen-qwen.json", "crible": "judge3-crible-qwen-gold.json"},
+        "gpt": {"baseline": "judge1-gpt-qwen.json", "bdi": "judge2-gpt-qwen.json", "crible": "judge3-crible-gpt-gold.json"},
+        "gemma": {"baseline": "judge1-gemma-qwen.json", "bdi": "judge2-gemma-qwen.json", "crible": "judge3-crible-gemma-local-gold.json"},
     },
     "gpt": {
-        "qwen": {"baseline": "judge1-qwen-gpt.json", "bdi": "judge2-qwen-gpt.json", "crible": "judge3-prismv2-qwen-gpt-local-gold.json"},
-        "gpt": {"baseline": "judge1-gpt-gpt.json", "bdi": "judge2-gpt-gpt.json", "crible": "judge3-prismv2-gpt-gpt-gold.json"},
-        "gemma": {"baseline": "judge1-gemma-gpt.json", "bdi": "judge2-gemma-gpt.json", "crible": "judge3-prismv2-gemma-gpt-local-gold.json"},
+        "qwen": {"baseline": "judge1-qwen-gpt.json", "bdi": "judge2-qwen-gpt.json", "crible": "judge3-crible-qwen-gpt-local-gold.json"},
+        "gpt": {"baseline": "judge1-gpt-gpt.json", "bdi": "judge2-gpt-gpt.json", "crible": "judge3-crible-gpt-gpt-gold.json"},
+        "gemma": {"baseline": "judge1-gemma-gpt.json", "bdi": "judge2-gemma-gpt.json", "crible": "judge3-crible-gemma-gpt-local-gold.json"},
     },
 }
 

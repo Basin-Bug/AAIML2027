@@ -2,7 +2,7 @@
   "artifact": "CRIBLE ALTA English experiments",
   "created_utc": "2026-08-30T03:49:53.001968+00:00",
   "file_count_excluding_indexes": 110,
-  "total_size_bytes_excluding_indexes": 106355151,
+  "total_size_bytes_excluding_indexes": 106355250,
   "notes": {
     "language": "English only",
     "alta_units": "238 items in 47 source-passage clusters",
@@ -320,8 +320,8 @@
     {
       "path": "alta/metadata/classification_and_informed_evaluation_summary.json",
       "role": "ALTA analysis metadata",
-      "size_bytes": 30479,
-      "sha256": "f32e709409527c02e656dd18f277ab3c3f57e912723454289e5e777cb45e2fdc"
+      "size_bytes": 30487,
+      "sha256": "372f0448b624c6f671e3949744e7d8e6d8b686fb7d3260dfd89dce033f4e335b"
     },
     {
       "path": "alta/metadata/blind_evaluation_summary.json",
@@ -338,14 +338,14 @@
     {
       "path": "alta/metadata/generation_configuration_audit.md",
       "role": "ALTA analysis metadata",
-      "size_bytes": 7684,
-      "sha256": "06d5471b57a8b8073aba7b3c4534903fdcedb9dccb0ba0f036862c1c4470a9a7"
+      "size_bytes": 7687,
+      "sha256": "78b86741dddf5912f6f8e4f9af6b8d578fae03940bc2b89493fa3211b31047fe"
     },
     {
       "path": "alta/metadata/classification_and_informed_evaluation_summary.md",
       "role": "ALTA analysis metadata",
-      "size_bytes": 8871,
-      "sha256": "f7e72e842cb19b0b9fd5c0c9372c603fefeef8faa902780a665a28a7f270607b"
+      "size_bytes": 8909,
+      "sha256": "afd2b74bb610704bc28d0432f02fdc731bcb8b3403316ff768dcb407a1bf855b"
     },
     {
       "path": "alta/metadata/blind_evaluation_summary.md",
@@ -360,40 +360,40 @@
       "sha256": "34d41368b513ed58b174c8c34a09963e7fde3c3ff4d8fd466b9756053085c3a2"
     },
     {
-      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gemma-gpt-local-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-crible-gemma-gpt-local-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "size_bytes": 14683,
-      "sha256": "f4b1ff7fcd88e63b8963fc12dbf3d3426e8f7247a28a328769c04705c15e9546"
+      "size_bytes": 14682,
+      "sha256": "e3ba129f8dba04f585ef0e2e2115321827833f8e9c425b2f8575b2f20dacf641"
     },
     {
-      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gemma-local-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-crible-gemma-local-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "size_bytes": 14738,
-      "sha256": "31eb25df1b5ea2f1083663420b45b4bfb0653ed16a83d5b91ef5ee70b446add9"
+      "size_bytes": 14737,
+      "sha256": "d687f1bc0e0dcd0c984ab7ed29b1f744f7a5064f38b2589b2ad593e865254897"
     },
     {
-      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gpt-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-crible-gpt-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "size_bytes": 14656,
-      "sha256": "54b54c8b16c532a3bfca8f60fcba43e86bcd0d651f84439cbd65fc15287ad108"
+      "size_bytes": 14655,
+      "sha256": "b7c348554be361e343e8de60c759eb8e1070741c5d6896619e0acf6be9ded7a1"
     },
     {
-      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-gpt-gpt-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-crible-gpt-gpt-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "size_bytes": 14658,
-      "sha256": "a08659b12aae763858311040544913d9a112d71816fdd9f534128b9f577c7071"
+      "size_bytes": 14657,
+      "sha256": "32254d2c1d347e42949a4f9653c9a91a9043aa034421864df9899069de88edd8"
     },
     {
-      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-qwen-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-crible-qwen-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "size_bytes": 14574,
-      "sha256": "0154214fd3904c658ed7aa1a6b5e0ac0d322b58afcf4c75b1c00e60ad1eb36c1"
+      "size_bytes": 14573,
+      "sha256": "f29f5c283259b75da726d928889f843228202aae1e7abc1cdaadfbec73d3cbe0"
     },
     {
-      "path": "alta/metadata/informed_crible_judge_cells/judge3-prismv2-qwen-gpt-local-gold-summary.json",
+      "path": "alta/metadata/informed_crible_judge_cells/judge3-crible-qwen-gpt-local-gold-summary.json",
       "role": "informed CRIBLE judge-cell summary",
-      "size_bytes": 14751,
-      "sha256": "ccd6862f93d91f5c38a09c306f4c5098b395678aabde8ed11a7ab833d404a84d"
+      "size_bytes": 14750,
+      "sha256": "5ada1aa5b0b80c0977b982ce3db92b407b802b210e75e52002279efe14942068"
     },
     {
       "path": "ablation/results/generator_qwen__condition_minus_explicit_status.json",
@@ -464,8 +464,8 @@
     {
       "path": "ablation/metadata/runbook.md",
       "role": "matched-ablation metadata",
-      "size_bytes": 3436,
-      "sha256": "902a5c5ee1c8572f01980de0e85a74ccc1fe95326b1ee38d37177a0ba093d280"
+      "size_bytes": 3440,
+      "sha256": "d40a5829f2857c9e92ebd69caa6d78e8c902affed3b5fe3b59a5921b063be95f"
     },
     {
       "path": "askbench/data/subset_ask_mind.jsonl",
@@ -590,8 +590,8 @@
     {
       "path": "askbench/metadata/runbook.md",
       "role": "AskBench metadata",
-      "size_bytes": 2950,
-      "sha256": "ef0d88203eb91e12fb32a3b149a66fac012799a92f27c4bc9387f6bb4c913ced"
+      "size_bytes": 2951,
+      "sha256": "01dd11a161c072991dabd7ed7f0bacbbc9280b98001dc59bfaf6369ed97da2fe"
     },
     {
       "path": "askbench/configs/condition_plain.ini",
@@ -624,16 +624,16 @@
       "sha256": "40369e7ad64a03608157d984477b8dc12910082776d063dee6a84ed4b35a08f8"
     },
     {
-      "path": "code/summarize_prism_v2_results.py",
+      "path": "code/summarize_crible_results.py",
       "role": "analysis code",
-      "size_bytes": 20459,
-      "sha256": "970d375121fe76fa91dfe093ce13c5040488d20947446f55914035be7054c618"
+      "size_bytes": 20515,
+      "sha256": "221fe8d95551e4fae726f36a2a5bcecf6286a2318a48e8b001177571fb831c5c"
     },
     {
       "path": "code/analyze_blind_response_eval.py",
       "role": "analysis code",
-      "size_bytes": 12727,
-      "sha256": "e5e15024ce1786e84a3073f5a0dd022ec1c953bda08b722b9c8a0a62e12f3c97"
+      "size_bytes": 12721,
+      "sha256": "c6b1785e7c27c07aaf4d32122d9fcfe428374afc169e89fec29afde759806ac8"
     },
     {
       "path": "code/compute_response_fleiss_kappa.py",
@@ -668,8 +668,8 @@
     {
       "path": "code/analyze_proxy_alignment.py",
       "role": "analysis code",
-      "size_bytes": 16162,
-      "sha256": "5899218d700e767513f43fdcd175087778d078258150009ccd883c3a80660f46"
+      "size_bytes": 16163,
+      "sha256": "0fba7b5e9b9d06458ae1be1d400a913a6e6a8cd7a4f5cc55c68fb689fe968406"
     }
   ]
 }

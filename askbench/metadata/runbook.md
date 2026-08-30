@@ -1,6 +1,6 @@
 # ALTA AskBench Runbook
 
-This package runs CRIBLE under the same native AskBench protocol as the existing Plain, Weak, FATA, and Strong results. CRIBLE directly generates the conversational action; it does not use a separate PRISM classifier or label-to-action mapping.
+This package runs CRIBLE under the same native AskBench protocol as the existing Plain, Weak, FATA, and Strong results. CRIBLE directly generates the conversational action; it does not use a separate CRIBLE classifier or label-to-action mapping.
 
 ## Protocol
 

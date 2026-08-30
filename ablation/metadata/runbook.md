@@ -8,12 +8,12 @@ response judging.
 
 | CLI condition | Prompt | Single de-specialization |
 |---|---|---|
-| `minus_explicit_status` | `prompt/3PRISM_v2_minus_explicit_status.txt` | Removes explicit Supported / Unconfirmed / Incompatible assignment from Premise Estimation. |
-| `minus_alternative_enumeration` | `prompt/3PRISM_v2_minus_alternative_enumeration.txt` | Removes explicit enumeration of competing interpretations from Communicative Goal Estimation. |
-| `minus_gricean_cues` | `prompt/3PRISM_v2_minus_gricean_cues.txt` | Removes Quantity / Quality / Relation / Manner cues and uses a neutral cooperative-stance instruction. |
+| `minus_explicit_status` | `prompt/3CRIBLE_v2_minus_explicit_status.txt` | Removes explicit Supported / Unconfirmed / Incompatible assignment from Premise Estimation. |
+| `minus_alternative_enumeration` | `prompt/3CRIBLE_v2_minus_alternative_enumeration.txt` | Removes explicit enumeration of competing interpretations from Communicative Goal Estimation. |
+| `minus_gricean_cues` | `prompt/3CRIBLE_v2_minus_gricean_cues.txt` | Removes Quantity / Quality / Relation / Manner cues and uses a neutral cooperative-stance instruction. |
 
 All prompts retain the same six-section output schema, label definitions,
-decision order, and final-response rules as `prompt/3PRISM_v2.txt`.
+decision order, and final-response rules as `prompt/3CRIBLE_v2.txt`.
 
 ## Run
 
