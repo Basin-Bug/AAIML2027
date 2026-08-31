@@ -1,0 +1,409 @@
+{
+  "n_items": 238,
+  "n_clusters": 47,
+  "models": {
+    "Qwen": "Qwen/Qwen3.5-9B",
+    "GPT": "gpt-5.4-mini",
+    "Gemini": "gemini-3-flash-preview (thinkingLevel=minimal)"
+  },
+  "vote_definition": "At least two identical predictions form a strict majority. All-different ties either abstain as NONE or use the frozen NUI>PC>II>NONE diagnostic priority as a sensitivity tiebreak.",
+  "systems": {
+    "Qwen": {
+      "accuracy": 0.6470588235294118,
+      "macro_f1": 0.6572618118285565,
+      "balanced_accuracy": 0.6169020190759321,
+      "per_class": {
+        "PC": {
+          "precision": 0.660377358490566,
+          "recall": 0.6730769230769231,
+          "f1": 0.6666666666666666,
+          "support": 52
+        },
+        "II": {
+          "precision": 0.7244094488188977,
+          "recall": 0.7863247863247863,
+          "f1": 0.7540983606557377,
+          "support": 117
+        },
+        "NUI": {
+          "precision": 0.9310344827586207,
+          "recall": 0.391304347826087,
+          "f1": 0.5510204081632653,
+          "support": 69
+        }
+      },
+      "prediction_distribution": {
+        "II": 127,
+        "NONE": 29,
+        "PC": 53,
+        "NUI": 29
+      },
+      "confusion_matrix": [
+        [
+          35,
+          13,
+          2,
+          2
+        ],
+        [
+          13,
+          92,
+          0,
+          12
+        ],
+        [
+          5,
+          22,
+          27,
+          15
+        ]
+      ]
+    },
+    "GPT": {
+      "accuracy": 0.6848739495798319,
+      "macro_f1": 0.6855775332411812,
+      "balanced_accuracy": 0.632664437012263,
+      "per_class": {
+        "PC": {
+          "precision": 0.9375,
+          "recall": 0.5769230769230769,
+          "f1": 0.7142857142857143,
+          "support": 52
+        },
+        "II": {
+          "precision": 0.7285714285714285,
+          "recall": 0.8717948717948718,
+          "f1": 0.7937743190661478,
+          "support": 117
+        },
+        "NUI": {
+          "precision": 0.7045454545454546,
+          "recall": 0.4492753623188406,
+          "f1": 0.5486725663716814,
+          "support": 69
+        }
+      },
+      "prediction_distribution": {
+        "II": 140,
+        "PC": 32,
+        "NONE": 22,
+        "NUI": 44
+      },
+      "confusion_matrix": [
+        [
+          30,
+          16,
+          5,
+          1
+        ],
+        [
+          1,
+          102,
+          8,
+          6
+        ],
+        [
+          1,
+          22,
+          31,
+          15
+        ]
+      ]
+    },
+    "Gemini": {
+      "accuracy": 0.6218487394957983,
+      "macro_f1": 0.6481775999913975,
+      "balanced_accuracy": 0.5914777653908089,
+      "per_class": {
+        "PC": {
+          "precision": 0.8372093023255814,
+          "recall": 0.6923076923076923,
+          "f1": 0.7578947368421053,
+          "support": 52
+        },
+        "II": {
+          "precision": 0.6791044776119403,
+          "recall": 0.7777777777777778,
+          "f1": 0.7250996015936255,
+          "support": 117
+        },
+        "NUI": {
+          "precision": 0.9545454545454546,
+          "recall": 0.30434782608695654,
+          "f1": 0.46153846153846156,
+          "support": 69
+        }
+      },
+      "prediction_distribution": {
+        "II": 134,
+        "PC": 43,
+        "NONE": 39,
+        "NUI": 22
+      },
+      "confusion_matrix": [
+        [
+          36,
+          14,
+          0,
+          2
+        ],
+        [
+          5,
+          91,
+          1,
+          20
+        ],
+        [
+          2,
+          29,
+          21,
+          17
+        ]
+      ]
+    },
+    "Majority_abstain": {
+      "accuracy": 0.6680672268907563,
+      "macro_f1": 0.6901320665723333,
+      "balanced_accuracy": 0.6220426111730459,
+      "per_class": {
+        "PC": {
+          "precision": 0.9166666666666666,
+          "recall": 0.6346153846153846,
+          "f1": 0.75,
+          "support": 52
+        },
+        "II": {
+          "precision": 0.7246376811594203,
+          "recall": 0.8547008547008547,
+          "f1": 0.7843137254901961,
+          "support": 117
+        },
+        "NUI": {
+          "precision": 0.9285714285714286,
+          "recall": 0.37681159420289856,
+          "f1": 0.5360824742268041,
+          "support": 69
+        }
+      },
+      "prediction_distribution": {
+        "II": 138,
+        "PC": 36,
+        "NONE": 36,
+        "NUI": 28
+      },
+      "confusion_matrix": [
+        [
+          33,
+          16,
+          1,
+          2
+        ],
+        [
+          2,
+          100,
+          1,
+          14
+        ],
+        [
+          1,
+          22,
+          26,
+          20
+        ]
+      ]
+    },
+    "Majority_priority_tiebreak": {
+      "accuracy": 0.680672268907563,
+      "macro_f1": 0.6963311851048554,
+      "balanced_accuracy": 0.6365353647962344,
+      "per_class": {
+        "PC": {
+          "precision": 0.8918918918918919,
+          "recall": 0.6346153846153846,
+          "f1": 0.7415730337078652,
+          "support": 52
+        },
+        "II": {
+          "precision": 0.7246376811594203,
+          "recall": 0.8547008547008547,
+          "f1": 0.7843137254901961,
+          "support": 117
+        },
+        "NUI": {
+          "precision": 0.8529411764705882,
+          "recall": 0.42028985507246375,
+          "f1": 0.5631067961165048,
+          "support": 69
+        }
+      },
+      "prediction_distribution": {
+        "II": 138,
+        "PC": 37,
+        "NONE": 29,
+        "NUI": 34
+      },
+      "confusion_matrix": [
+        [
+          33,
+          16,
+          2,
+          1
+        ],
+        [
+          2,
+          100,
+          3,
+          12
+        ],
+        [
+          2,
+          22,
+          29,
+          16
+        ]
+      ]
+    },
+    "Oracle_abstain": {
+      "accuracy": 0.8109243697478992,
+      "macro_f1": 0.8669530620294627,
+      "balanced_accuracy": 0.7771274619100706,
+      "per_class": {
+        "PC": {
+          "precision": 1.0,
+          "recall": 0.7884615384615384,
+          "f1": 0.8817204301075269,
+          "support": 52
+        },
+        "II": {
+          "precision": 1.0,
+          "recall": 0.9487179487179487,
+          "f1": 0.9736842105263158,
+          "support": 117
+        },
+        "NUI": {
+          "precision": 1.0,
+          "recall": 0.5942028985507246,
+          "f1": 0.7454545454545455,
+          "support": 69
+        }
+      },
+      "prediction_distribution": {
+        "II": 111,
+        "NONE": 45,
+        "PC": 41,
+        "NUI": 41
+      },
+      "confusion_matrix": [
+        [
+          41,
+          0,
+          0,
+          11
+        ],
+        [
+          0,
+          111,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          41,
+          28
+        ]
+      ]
+    }
+  },
+  "strict_majority": {
+    "covered_items": 231,
+    "ties_all_different": 7,
+    "coverage": 0.9705882352941176,
+    "accuracy_on_covered": 0.6883116883116883
+  },
+  "pairwise_agreement": {
+    "Qwen__GPT": {
+      "exact_agreement": 0.680672268907563,
+      "cohen_kappa": 0.4869234696771997
+    },
+    "Qwen__Gemini": {
+      "exact_agreement": 0.7436974789915967,
+      "cohen_kappa": 0.5919388386081286
+    },
+    "GPT__Gemini": {
+      "exact_agreement": 0.7142857142857143,
+      "cohen_kappa": 0.5333602445072372
+    }
+  },
+  "paired_cluster_bootstrap": {
+    "Majority_priority_tiebreak_minus_Qwen": {
+      "accuracy": {
+        "delta": 0.03361344537815125,
+        "ci95": [
+          -0.00421940928270037,
+          0.07229043834914124
+        ]
+      },
+      "macro_f1": {
+        "delta": 0.03906937327629889,
+        "ci95": [
+          -0.010523859263438675,
+          0.08427706487590887
+        ]
+      },
+      "balanced_accuracy": {
+        "delta": 0.019633345720302287,
+        "ci95": [
+          -0.021264926124436867,
+          0.05719239765561748
+        ]
+      }
+    },
+    "Majority_priority_tiebreak_minus_GPT": {
+      "accuracy": {
+        "delta": -0.004201680672268893,
+        "ci95": [
+          -0.059523809523809534,
+          0.045454545454545414
+        ]
+      },
+      "macro_f1": {
+        "delta": 0.010753651863674163,
+        "ci95": [
+          -0.05077120485445948,
+          0.06873079436834095
+        ]
+      },
+      "balanced_accuracy": {
+        "delta": 0.0038709277839713563,
+        "ci95": [
+          -0.05574287942708756,
+          0.05975957943290405
+        ]
+      }
+    },
+    "Majority_priority_tiebreak_minus_Gemini": {
+      "accuracy": {
+        "delta": 0.05882352941176472,
+        "ci95": [
+          0.022727272727272707,
+          0.09712339440188733
+        ]
+      },
+      "macro_f1": {
+        "delta": 0.04815358511345791,
+        "ci95": [
+          0.009752962460832782,
+          0.08919682673740192
+        ]
+      },
+      "balanced_accuracy": {
+        "delta": 0.04505759940542553,
+        "ci95": [
+          0.007623829069645259,
+          0.08589651029973609
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+generator,ablation,both_correct,full_only_correct,ablation_only_correct,both_wrong
+qwen,minus_explicit_status,132,22,23,61
+qwen,minus_alternative_enumeration,137,17,16,68
+qwen,minus_gricean_cues,131,23,16,68
+gpt,minus_explicit_status,142,21,30,45
+gpt,minus_alternative_enumeration,145,18,18,57
+gpt,minus_gricean_cues,150,13,25,50

@@ -1,0 +1,13 @@
+generator,condition_a,condition_b,phi_pearson_correctness
+qwen,full,minus_explicit_status,0.5849407830309021
+qwen,full,minus_alternative_enumeration,0.6972770512466978
+qwen,full,minus_gricean_cues,0.6491999888649558
+qwen,minus_explicit_status,minus_alternative_enumeration,0.650570021217395
+qwen,minus_explicit_status,minus_gricean_cues,0.6034987656085596
+qwen,minus_alternative_enumeration,minus_gricean_cues,0.6405761549869067
+gpt,full,minus_explicit_status,0.4889470816237562
+gpt,full,minus_alternative_enumeration,0.6495705521472395
+gpt,full,minus_gricean_cues,0.6180280299163814
+gpt,minus_explicit_status,minus_alternative_enumeration,0.5293531251746085
+gpt,minus_explicit_status,minus_gricean_cues,0.5431155970129516
+gpt,minus_alternative_enumeration,minus_gricean_cues,0.6385284718843394

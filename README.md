@@ -6,8 +6,9 @@ files remain unchanged; this directory contains consistently renamed copies.
 ## Contents
 
 - `prompts/`: three main conditions, three matched ablations, and both judge rubrics.
-- `alta/`: 238-item data, six generation files, 18 informed judgment files,
-  18 blind judgment files, and analysis metadata.
+- `alta/`: 238-item data, seven generation files (Qwen, GPT, and Gemini Full
+  CRIBLE plus the original controls), 18 informed judgment files, 18 blind
+  judgment files, and analysis metadata.
 - `ablation/`: six Qwen/GPT matched-ablation outputs and cluster-bootstrap summaries.
 - `askbench/`: two 400-row subsets, ten detailed condition results, frozen
   configs, CRIBLE policy, bootstrap results, and post-hoc proxy analysis.
@@ -83,8 +84,21 @@ source-passage clusters. AskBench behavioral intervals use paired benchmark rows
 PC-rerun merge; the included control matches all 52 reruns by exact context plus
 user utterance and retains the published point estimates.
 
+## Gemini And Voting
+
+The packaged Gemini Full CRIBLE condition uses `gemini-3-flash-preview` with
+`thinkingLevel=minimal`, `temperature=0`, `maxOutputTokens=3072`, no explicit
+`top_p`, and no seed. All 238 outputs parsed successfully.
+
+Three-generator voting compares the aligned Qwen, GPT, and Gemini Full CRIBLE
+predictions. A strict two-of-three majority exists for 231/238 items. The
+strict-majority-with-abstention condition obtains 0.668 accuracy and 0.690
+Macro-F1. As a sensitivity analysis, all-different ties are resolved using the
+frozen label priority `NUI > PC > II > NONE`, yielding 0.681 accuracy and 0.696
+Macro-F1. There is no model-priority tie-break. The oracle result is reported
+only as descriptive headroom.
+
 ## Integrity
 
-`MANIFEST.json` and `FILE_INDEX.csv` record source provenance, byte size, and
-SHA-256 for every copied artifact. File count: 110. Payload size:
-106500215 bytes.
+`MANIFEST.json` and `FILE_INDEX.csv` record repository-relative paths, roles,
+byte sizes, and SHA-256 values for every packaged artifact.
