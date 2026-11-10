@@ -2,8 +2,8 @@
 
 English-language experiment artifacts assembled from frozen local outputs.
 This update replaces the historical `alta/` directory with `main/` and adds
-the None60 controls, minimal-CoT condition, three-judge evaluations, and the
-latest two-annotator classification audit. Original experimental sources remain unchanged.
+the None60 controls, minimal-CoT condition, and three-judge evaluations.
+Original experimental sources remain unchanged.
 
 ## Contents
 
@@ -20,7 +20,7 @@ latest two-annotator classification audit. Original experimental sources remain 
 - `ablation/`: the unchanged six Qwen/GPT matched-ablation outputs and summaries.
 - `askbench/`: the unchanged two 400-row subsets, ten detailed condition results,
   frozen configurations, CRIBLE policy, bootstrap summaries, and proxy analyses.
-- `appendix/`: the latest paired human classification audit and English summary.
+- `appendix/`: reserved for the supplementary PDF to be provided by the author.
 - `code/`: historical analysis scripts and selected current source snapshots.
 
 ## Dataset identity and pairing
@@ -34,7 +34,6 @@ the separately retained original subsets use the grouped `qas` schema.
 The 238 constructed examples cover PC, II, and NUI (47 passages). The None60
 controls reuse original questions verbatim (41 passages) and have provisional,
 first-pass labels. Eight passage clusters are shared; the union has 80 clusters.
-The human audit samples 60 examples from the constructed set, not from None60.
 
 ## Retained responses and technical recovery
 
@@ -84,7 +83,6 @@ Interpret response-quality results with this historical limitation in mind.
 The None60 comparisons are unaffected by those ten historical rows: the retained
 blind analysis does not establish a significant CRIBLE appropriateness loss
 versus Baseline after the declared corrections; this does not establish equivalence.
-The human audit has 32/60 agreement and kappa 0.311; 28 items remain unresolved.
 
 ## Integrity and reproducibility
 

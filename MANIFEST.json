@@ -10,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 5867,
-      "sha256": "b8eecfc9ee2a838656a8d56e83244d5f8e92bff88e952ffe368b56aab210c602"
+      "size_bytes": 5659,
+      "sha256": "0e6eb204fab9974ed75f362c513d8bc8033b4a8b4f7130a67911f5689383a8a0"
     },
     {
       "path": "ablation/metadata/ablation_behavior_diversity_analysis.json",
@@ -102,31 +102,6 @@
       "path": "ablation/results/generator_qwen__condition_minus_gricean_cues.json",
       "size_bytes": 2229319,
       "sha256": "ed06fc90922a677f4677f4d109d82f0b95cc597df7bd8bdd2b30ee1cd9ca778b"
-    },
-    {
-      "path": "appendix/README.txt",
-      "size_bytes": 864,
-      "sha256": "f28302671f6e108ca62f1be65699596c41eae4a13101c73220a925f4fef7b412"
-    },
-    {
-      "path": "appendix/annotation/annotator2_original_labels.json",
-      "size_bytes": 984,
-      "sha256": "73dfd38b4aa4094a8d3e7a4be926b16cf760a312f0d981171de581185ba86229"
-    },
-    {
-      "path": "appendix/annotation/paired_labels_60.json",
-      "size_bytes": 158946,
-      "sha256": "bfa95e0a11eb32e484bba285e1b5b31183063a8e545bb2ba05060a963065eef7"
-    },
-    {
-      "path": "appendix/annotation/reference_match_ci.json",
-      "size_bytes": 557,
-      "sha256": "8f8f9201ad1b54054f3530db7c7f284ae63bed6ba6c2e64489890902192a3db5"
-    },
-    {
-      "path": "appendix/annotation/statistics.json",
-      "size_bytes": 1402,
-      "sha256": "32b8cdc08f0971d9b9beaa48a4ed19d994430cea4a3c840a39306735bbf426c4"
     },
     {
       "path": "askbench/configs/condition_crible.ini",
@@ -325,8 +300,8 @@
     },
     {
       "path": "code/verify_release.py",
-      "size_bytes": 4712,
-      "sha256": "cbd7052575aeb41ac44862f9cba03b22a7cd9538fb2ead1bdf6b572854d58d94"
+      "size_bytes": 4444,
+      "sha256": "e6f33d8e01c84b24db53172def00e6ef4393e843b3f9a3372ab8551abe3e446d"
     },
     {
       "path": "main/data/none_60_items_41_clusters.json",
@@ -1105,13 +1080,13 @@
     },
     {
       "path": "main/metadata/update_20261110_provenance.json",
-      "size_bytes": 47940,
-      "sha256": "742c5a5bfc366567f0117698815464fc0dcd037316896b332df5527d52d719f9"
+      "size_bytes": 47040,
+      "sha256": "a226ee586d6b3f69b95c210c1adc835f14831ae17577caab2a1cbc3ffbb83b19"
     },
     {
       "path": "main/metadata/update_20261110_validation.json",
-      "size_bytes": 7194,
-      "sha256": "966230295d6ab428f881a8780e305027942b1b7c1f9ab0c5c7ed5935f75da1aa"
+      "size_bytes": 7217,
+      "sha256": "1b2116af2a44b382c007e2d4d43a1c658d860548109c27b3e1b1cc927b2850be"
     },
     {
       "path": "prompts/ablation/condition_crible_minus_alternative_enumeration.txt",
@@ -1159,6 +1134,6 @@
       "sha256": "97268bb023376765a89a35d5f276c169914924181c393326bc5a6d578c81e582"
     }
   ],
-  "file_count_excluding_indexes": 231,
-  "total_size_bytes_excluding_indexes": 145577591
+  "file_count_excluding_indexes": 226,
+  "total_size_bytes_excluding_indexes": 145413485
 }

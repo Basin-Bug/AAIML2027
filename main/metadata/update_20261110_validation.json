@@ -351,6 +351,6 @@
       "items": 298
     }
   ],
-  "human_labels_version": "annotator1_original_and_annotator2_corrected",
+  "appendix_policy": "Reserved for user-provided PDF; annotation results are not packaged here",
   "no_inference_executed": true
 }

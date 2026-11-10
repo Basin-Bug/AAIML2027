@@ -65,16 +65,13 @@ def main():
     assert ratings == 14304
     assert missing_responses == 10 and retained_scores_with_missing_response == 60
     assert len(read(ROOT/'main/generations/generator_gemini__condition_crible.json'))==238
-    paired = read(ROOT/'appendix/annotation/paired_labels_60.json')
-    assert len(paired)==60 and sum(r['annotator1']==r['annotator2'] for r in paired)==32
-    assert Counter(r['annotator2'] for r in paired)=={'PC':18,'II':20,'NUI':22}
     assert not (ROOT/'alta').exists()
     assert len(list((ROOT/'main/judgments/informed').glob('*.json')))==24
     assert len(list((ROOT/'main/judgments/blind').glob('*.json')))==24
     print(f'PASS: {len(recorded)} payload hashes; 298 items / 80 passages; '
           '8 paired generation files + Gemini238; 48 judgment files / 14304 serialized ratings '
           '(all saved scores retained, including 60 with historically missing parsed responses); '
-          'latest 60 paired human labels; no detected API tokens.')
+          'no detected API tokens.')
 
 
 if __name__=='__main__':
