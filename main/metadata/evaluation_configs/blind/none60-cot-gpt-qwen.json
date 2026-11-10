@@ -1,0 +1,21 @@
+{
+  "judge": "qwen",
+  "model": "/data/huggingface_cache/hub/models--Qwen--Qwen3.5-27B/snapshots/fc05daec18b0a78c049392ed2e771dde82bdf654",
+  "gold_informed": false,
+  "visible_fields": [
+    "context",
+    "myuserspeech",
+    "assistant_response"
+  ],
+  "rubric_sha256": "093fba5e931df5e34bebd22dfbcf59e8495396ab63744e44e5727ca08bb01727",
+  "source_sha256": "d4cf2b46293ddefd315f57433d354669d8af8f1de0b908229c5a310a798f0a79",
+  "run": "none60-cot-gpt",
+  "max_output_tokens": 1024,
+  "dependency_sha256": {
+    "evaluate_new_runs_blind.py": "ccd5a0ac49e2ad4b9814c91abcd26340db06fb96b71557517c08d85f6a6a5604",
+    "evaluate_new_runs.py": "a6c6bcf673094456e7442317ad1584f4b29a3c59f72e5688f0570fa0950a6926",
+    "evaluate_new_runs_gemma.py": "a043fb049591bc4de7bd4ae9346a76f97008a029d9e02365da24011a40fe063e",
+    "run_blind_response_eval.py": "8589ecc096bea215686ccdd0a1d5eb3b8ebe2f936205e2308db28acdf40e60e4"
+  },
+  "evaluation_signature": "686b15f1ec858c2cac714caec546c426eb77c6ce8d029d96183b9f54ae734333"
+}

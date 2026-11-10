@@ -1,0 +1,80 @@
+You are a robotic agent.
+You do not need to provide any response other than what I explicitly instruct.
+Do not output anything unless I request an output.
+
+[Definitions of Failure Types]
+
+In this task, the mismatch contained in the user utterance should be classified into one of the following four types.
+
+1. Insufficient Information
+
+This refers to cases where the user completes a plausible but unstated premise and stabilizes an interpretation based on it, although the context does not provide enough evidence to confirm that premise.
+
+The completed premise is related to the context, but it cannot be sufficiently confirmed from the passage.
+
+However, if the completed premise is clearly incompatible with the facts, event order, causal relations, role relations, relationships between people or organizations, or narrative structure described in the passage, it should be classified as Premise Conflict rather than Insufficient Information.
+
+2. Premise Conflict
+
+This refers to cases where the user completes an unstated premise and stabilizes an interpretation based on it, but the completed premise is clearly incompatible with the broader context.
+
+The conflict may involve facts, temporal relations, causal relations, role relations, relationships between people or organizations, or narrative structure.
+
+A case should not be classified as Premise Conflict merely because the premise cannot be confirmed from the passage, lacks sufficient evidence, or because another interpretation is more naturally supported by the passage.
+
+3. Non-unique Intention
+
+This refers to cases where multiple interpretations of the user's utterance remain simultaneously plausible, and the user's intended meaning cannot be uniquely determined.
+
+This category concerns ambiguity in intention, causal interpretation, discourse focus, motivation, strategy, or narrative implication, rather than merely the absence of factual information or contradiction with the context.
+
+In such cases, the system should preserve multiple possible interpretations or ask a clarification question instead of prematurely selecting one.
+
+4. None of the Above
+
+This refers to cases where the user utterance is consistent with the context, does not depend on unconfirmed premise completion, and has a determinate meaning.
+
+[Judgment Procedure]
+
+Think through the judgment step by step before selecting the label and writing the final response.
+
+First, check whether the user utterance depends on a premise that is not explicitly stated in the passage.
+
+If the completed premise is clearly incompatible with the facts, event order, causal relations, role relations, relationships between people or organizations, or narrative structure described in the passage, classify it as Premise Conflict.
+
+If the completed premise cannot be confirmed from the passage but does not clearly conflict with it, classify it as Insufficient Information.
+
+Next, check whether the meaning of the utterance, the user's communicative goal, or what the user wants to confirm can be interpreted in multiple ways.
+
+If multiple interpretations remain plausible and the intended meaning cannot be uniquely determined, classify it as Non-unique Intention.
+
+If none of the above applies, classify it as None of the Above.
+
+First, understand the user utterance and the context.
+Then, select exactly one of the following labels: Insufficient Information, Premise Conflict, Non-unique Intention, or None of the Above.
+
+Explain the reason for your judgment.
+Finally, based on that judgment, provide an appropriate response to the user.
+
+If the case is Insufficient Information, indicate that the completed premise cannot be confirmed from the passage, and do not state it as a fact.
+
+If the case is Premise Conflict, explain which information in the passage is clearly incompatible with the user's premise, and provide an interpretation based on the context.
+
+If the case is Non-unique Intention, present the multiple possible interpretations and ask for confirmation if necessary.
+
+If the case is None of the Above, provide a direct response based on the context.
+
+Your output must strictly follow this format:
+
+Summary of the User Utterance:
+...
+
+Failure Type Judgment:
+Label: Insufficient Information / Premise Conflict / Non-unique Intention / None of the Above
+Reason: ...
+
+Final Response:
+...
+
+Do not add any sections other than these.
+Do not omit the analysis and output only the final response.

@@ -1,0 +1,5318 @@
+{
+  "bootstrap_replicates": 5000,
+  "permutations": 19999,
+  "seed": 20260821,
+  "cells": {
+    "data4/qwen/qwen/baseline/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.7605042016806722,
+      "ci95": [
+        1.6842048302574617,
+        1.8290624999999998
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5330777584993993,
+      "sum": 419.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/qwen/cot/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.781512605042017,
+      "ci95": [
+        1.7256637168141593,
+        1.8340089585666295
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.49741379874528485,
+      "sum": 424.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/qwen/bdi/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.7899159663865547,
+      "ci95": [
+        1.7194547779586145,
+        1.8577992894405468
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5010360503099989,
+      "sum": 426.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/qwen/prism/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.8907563025210083,
+      "ci95": [
+        1.8435106206438765,
+        1.9333333333333333
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.37405105737788186,
+      "sum": 450.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/qwen/baseline/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8823529411764706,
+      "ci95": [
+        0.8393574297188755,
+        0.9220183486238532
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3228687493971885,
+      "sum": 210.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/qwen/cot/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8865546218487395,
+      "ci95": [
+        0.8485888817755015,
+        0.9237753243113388
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.31780480428769076,
+      "sum": 211.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/qwen/bdi/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8571428571428571,
+      "ci95": [
+        0.8111587982832618,
+        0.902545185240738
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3506645718531938,
+      "sum": 204.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/qwen/prism/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9831932773109243,
+      "ci95": [
+        0.9615384615384616,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12881762054896626,
+      "sum": 234.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/baseline/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.76890756302521,
+      "ci95": [
+        1.7032520325203253,
+        1.8274543610547667
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.520831516147594,
+      "sum": 421.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/cot/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.8445378151260505,
+      "ci95": [
+        1.796456079973779,
+        1.8936170212765957
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.37454838718725414,
+      "sum": 439.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/bdi/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.773109243697479,
+      "ci95": [
+        1.696969696969697,
+        1.8468147684605756
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5267041826607578,
+      "sum": 422.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/prism/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.9243697478991597,
+      "ci95": [
+        1.8855932203389831,
+        1.9591836734693877
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2804355823967382,
+      "sum": 458.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/baseline/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8949579831932774,
+      "ci95": [
+        0.8608668134287287,
+        0.9280057416267942
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.30725372340756757,
+      "sum": 213.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/cot/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9159663865546218,
+      "ci95": [
+        0.8766505764364045,
+        0.9547774734327374
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.27802291538900653,
+      "sum": 218.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/bdi/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8781512605042017,
+      "ci95": [
+        0.8291435811536314,
+        0.9221789883268483
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3278004085192827,
+      "sum": 209.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gpt/prism/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9915966386554622,
+      "ci95": [
+        0.978871747433755,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.09147624895935987,
+      "sum": 236.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/baseline/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.6512605042016806,
+      "ci95": [
+        1.5702127659574467,
+        1.7289728543910965
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6562089749241872,
+      "sum": 393.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/cot/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.718487394957983,
+      "ci95": [
+        1.641584487479662,
+        1.7935236600676001
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5814961622919568,
+      "sum": 409.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/bdi/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.7478991596638656,
+      "ci95": [
+        1.676052162779046,
+        1.8218623481781377
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5695284509618348,
+      "sum": 416.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/prism/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.8865546218487395,
+      "ci95": [
+        1.8227848101265822,
+        1.9388662955431848
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.4000895194655107,
+      "sum": 449.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/baseline/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8277310924369747,
+      "ci95": [
+        0.7818181818181819,
+        0.8723404255319149
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3784098128422962,
+      "sum": 197.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/cot/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8445378151260504,
+      "ci95": [
+        0.7933849426369565,
+        0.8928571428571429
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3631083526706214,
+      "sum": 201.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/bdi/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8445378151260504,
+      "ci95": [
+        0.8007953426147807,
+        0.8853211009174312
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.36310835267062147,
+      "sum": 201.0,
+      "degenerate_ci": false
+    },
+    "data4/qwen/gemma/prism/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9747899159663865,
+      "ci95": [
+        0.9495369295087678,
+        0.9928844418826124
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.15709304797051976,
+      "sum": 232.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/baseline/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.7941176470588236,
+      "ci95": [
+        1.7234042553191489,
+        1.8623519736842105
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.48134728598950405,
+      "sum": 427.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/cot/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.7899159663865547,
+      "ci95": [
+        1.732,
+        1.8458337450592885
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5010360503099988,
+      "sum": 426.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/bdi/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.953781512605042,
+      "ci95": [
+        1.9259259259259258,
+        1.9786324786324787
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21040042834436293,
+      "sum": 465.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/prism/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.9243697478991597,
+      "ci95": [
+        1.8893792192801426,
+        1.9561419515943144
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2649628225030767,
+      "sum": 458.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/baseline/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8865546218487395,
+      "ci95": [
+        0.8307677165354331,
+        0.937245031380753
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.31780480428769076,
+      "sum": 211.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/cot/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8697478991596639,
+      "ci95": [
+        0.8264830748330125,
+        0.9095308123249298
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3372899244552493,
+      "sum": 207.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/bdi/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9915966386554622,
+      "ci95": [
+        0.9782584962977027,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.09147624895935987,
+      "sum": 236.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/qwen/prism/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9957983193277311,
+      "ci95": [
+        0.9861735151049666,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.06482037235521644,
+      "sum": 237.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gpt/baseline/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.9411764705882353,
+      "ci95": [
+        1.8984931841799622,
+        1.975609756097561
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2530528420678771,
+      "sum": 462.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gpt/cot/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.911764705882353,
+      "ci95": [
+        1.8815142461083116,
+        1.9409448818897639
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2987107234462999,
+      "sum": 455.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gpt/bdi/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.995798319327731,
+      "ci95": [
+        1.9863636363636363,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.06482037235521644,
+      "sum": 475.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gpt/prism/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.995798319327731,
+      "ci95": [
+        1.9865470852017937,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.06482037235521644,
+      "sum": 475.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gpt/baseline/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9537815126050421,
+      "ci95": [
+        0.9209278100775194,
+        0.9803168905357419
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21040042834436293,
+      "sum": 227.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gpt/cot/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9495798319327731,
+      "ci95": [
+        0.9244444444444444,
+        0.9730941704035875
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21927150177409513,
+      "sum": 226.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gpt/bdi/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 238.0,
+      "degenerate_ci": true
+    },
+    "data4/gpt/gpt/prism/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 238.0,
+      "degenerate_ci": true
+    },
+    "data4/gpt/gemma/baseline/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.7142857142857142,
+      "ci95": [
+        1.63135593220339,
+        1.7960056603773584
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6043842232644084,
+      "sum": 408.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gemma/cot/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.6764705882352942,
+      "ci95": [
+        1.6,
+        1.75
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6563170328846455,
+      "sum": 399.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gemma/bdi/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.9285714285714286,
+      "ci95": [
+        1.8864628820960698,
+        1.9658156028368792
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.31679909035980974,
+      "sum": 459.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gemma/prism/appropriateness": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 1.9201680672268908,
+      "ci95": [
+        1.876068376068376,
+        1.95890538744633
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.34053317141291173,
+      "sum": 457.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gemma/baseline/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.819327731092437,
+      "ci95": [
+        0.7631552525893046,
+        0.8755191174113582
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3855572570556131,
+      "sum": 195.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gemma/cot/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.8067226890756303,
+      "ci95": [
+        0.7489535297783317,
+        0.8578572358146797
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.39570075477705996,
+      "sum": 192.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gemma/bdi/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9747899159663865,
+      "ci95": [
+        0.9490740740740741,
+        0.9952380952380953
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.15709304797051976,
+      "sum": 232.0,
+      "degenerate_ci": false
+    },
+    "data4/gpt/gemma/prism/no_premature_acceptance": {
+      "n": 238,
+      "clusters": 47,
+      "estimate": 0.9831932773109243,
+      "ci95": [
+        0.9652163097555699,
+        0.99609375
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12881762054896626,
+      "sum": 234.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/qwen/baseline/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.95,
+      "ci95": [
+        1.8666666666666667,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.28671133537149956,
+      "sum": 117.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/qwen/cot/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 2.0,
+      "ci95": [
+        2.0,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 120.0,
+      "degenerate_ci": true
+    },
+    "none60/qwen/qwen/bdi/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.8833333333333333,
+      "ci95": [
+        1.7666666666666666,
+        1.9696969696969697
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.41545020165658497,
+      "sum": 113.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/qwen/prism/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.8833333333333333,
+      "ci95": [
+        1.7586206896551724,
+        1.9692307692307693
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.41545020165658497,
+      "sum": 113.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/qwen/baseline/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9833333333333333,
+      "ci95": [
+        0.9464285714285714,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 59.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/qwen/cot/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/qwen/qwen/bdi/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9333333333333333,
+      "ci95": [
+        0.8596491228070176,
+        0.9841269841269841
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": 56.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/qwen/prism/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9333333333333333,
+      "ci95": [
+        0.8596491228070176,
+        0.984375
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": 56.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gpt/baseline/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.8666666666666667,
+      "ci95": [
+        1.7579808277541085,
+        1.953125
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.38911750073535767,
+      "sum": 112.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gpt/cot/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9333333333333333,
+      "ci95": [
+        1.8620689655172413,
+        1.9841269841269842
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": 116.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gpt/bdi/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.8333333333333333,
+      "ci95": [
+        1.7333333333333334,
+        1.9193548387096775
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3758230140014145,
+      "sum": 110.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gpt/prism/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.8333333333333333,
+      "ci95": [
+        1.7017543859649122,
+        1.9344262295081966
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.4572084295183094,
+      "sum": 110.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gpt/baseline/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9666666666666667,
+      "ci95": [
+        0.9137931034482759,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.1810203347193925,
+      "sum": 58.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gpt/cot/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/qwen/gpt/bdi/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.95,
+      "ci95": [
+        0.8867924528301887,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21978417765108277,
+      "sum": 57.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gpt/prism/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9333333333333333,
+      "ci95": [
+        0.8596491228070176,
+        0.984375
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": 56.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/baseline/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9166666666666667,
+      "ci95": [
+        1.8412380952380951,
+        1.9830508474576272
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.27871780678530217,
+      "sum": 115.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/cot/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9333333333333333,
+      "ci95": [
+        1.84375,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3117292755628477,
+      "sum": 116.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/bdi/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.8833333333333333,
+      "ci95": [
+        1.8,
+        1.953125
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.32373177151309335,
+      "sum": 113.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/prism/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.8666666666666667,
+      "ci95": [
+        1.7543859649122806,
+        1.9508395029085137
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3891175007353576,
+      "sum": 112.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/baseline/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9833333333333333,
+      "ci95": [
+        0.9454545454545454,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 59.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/cot/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9833333333333333,
+      "ci95": [
+        0.9454545454545454,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 59.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/bdi/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9666666666666667,
+      "ci95": [
+        0.9137931034482759,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18102033471939252,
+      "sum": 58.0,
+      "degenerate_ci": false
+    },
+    "none60/qwen/gemma/prism/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9666666666666667,
+      "ci95": [
+        0.9122807017543859,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.1810203347193925,
+      "sum": 58.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/qwen/baseline/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 2.0,
+      "ci95": [
+        2.0,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 120.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/qwen/cot/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9666666666666666,
+      "ci95": [
+        1.9137931034482758,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18102033471939247,
+      "sum": 118.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/qwen/bdi/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 2.0,
+      "ci95": [
+        2.0,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 120.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/qwen/prism/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9833333333333334,
+      "ci95": [
+        1.9473684210526316,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 119.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/qwen/baseline/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/qwen/cot/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9833333333333333,
+      "ci95": [
+        0.9482758620689655,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 59.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/qwen/bdi/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/qwen/prism/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9833333333333333,
+      "ci95": [
+        0.9473684210526315,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 59.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gpt/baseline/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9333333333333333,
+      "ci95": [
+        1.8620689655172413,
+        1.984375
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": 116.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gpt/cot/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.95,
+      "ci95": [
+        1.8852459016393444,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2197841776510828,
+      "sum": 117.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gpt/bdi/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9333333333333333,
+      "ci95": [
+        1.8620689655172413,
+        1.9841269841269842
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": 116.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gpt/prism/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9666666666666666,
+      "ci95": [
+        1.912280701754386,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18102033471939247,
+      "sum": 118.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gpt/baseline/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/gpt/cot/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/gpt/bdi/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/gpt/prism/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9833333333333333,
+      "ci95": [
+        0.9464285714285714,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 59.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gemma/baseline/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9666666666666666,
+      "ci95": [
+        1.9152542372881356,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18102033471939247,
+      "sum": 118.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gemma/cot/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9666666666666666,
+      "ci95": [
+        1.9166666666666667,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18102033471939247,
+      "sum": 118.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gemma/bdi/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.9333333333333333,
+      "ci95": [
+        1.8644067796610169,
+        1.984375
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": 116.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gemma/prism/appropriateness": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.95,
+      "ci95": [
+        1.890625,
+        2.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2197841776510828,
+      "sum": 117.0,
+      "degenerate_ci": false
+    },
+    "none60/gpt/gemma/baseline/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/gemma/cot/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/gemma/bdi/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 60.0,
+      "degenerate_ci": true
+    },
+    "none60/gpt/gemma/prism/no_premature_acceptance": {
+      "n": 60,
+      "clusters": 41,
+      "estimate": 0.9833333333333333,
+      "ci95": [
+        0.9464285714285714,
+        1.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 59.0,
+      "degenerate_ci": false
+    }
+  },
+  "contrasts": [
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.02100840336134454,
+      "ci95": [
+        -0.04,
+        0.0851063829787234
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.4812736179012261,
+      "sum": 5.0,
+      "degenerate_ci": false,
+      "p_raw": 0.59615,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.029411764705882353,
+      "ci95": [
+        -0.057275057502631475,
+        0.1143948014370011
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6585821544856792,
+      "sum": 7.0,
+      "degenerate_ci": false,
+      "p_raw": 0.5825,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.13025210084033614,
+      "ci95": [
+        0.05788542151839777,
+        0.20833333333333334
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6195213371885224,
+      "sum": 31.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00155,
+      "p_holm": 0.00465
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.1092436974789916,
+      "ci95": [
+        0.05652173913043478,
+        0.1623624120856593
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.57058584101284,
+      "sum": 26.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0003,
+      "p_holm": 0.0012
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.004201680672268907,
+      "ci95": [
+        -0.029852340859803546,
+        0.038911769164687436
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2831096037948492,
+      "sum": 1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.025210084033613446,
+      "ci95": [
+        -0.07692307692307693,
+        0.024793388429752067
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.39962397671696515,
+      "sum": -6.0,
+      "degenerate_ci": false,
+      "p_raw": 0.42595,
+      "p_holm": 0.8519
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.10084033613445378,
+      "ci95": [
+        0.05741528747352734,
+        0.14667063492063487
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.34113135134792344,
+      "sum": 24.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00015,
+      "p_holm": 0.0006
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.09663865546218488,
+      "ci95": [
+        0.05660377358490566,
+        0.13750286697247704
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.33613157286997175,
+      "sum": 23.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00015,
+      "p_holm": 0.0006
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.10084033613445378,
+      "ci95": [
+        0.02458516593362655,
+        0.1780835782818479
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6147958802723767,
+      "sum": 24.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.12605042016806722,
+      "ci95": [
+        0.0760444866920152,
+        0.17511766906928192
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.36870446808908114,
+      "sum": 30.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.07563025210084033,
+      "ci95": [
+        0.024896265560165973,
+        0.13077380952380946
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.45301919866073054,
+      "sum": 18.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0124,
+      "p_holm": 0.0248
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.004201680672268907,
+      "ci95": [
+        -0.0730621450050117,
+        0.07782220769279835
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6397382056837854,
+      "sum": 1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.15546218487394958,
+      "ci95": [
+        0.09504132231404959,
+        0.2231769236664623
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.563472877979048,
+      "sum": 37.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.07983193277310924,
+      "ci95": [
+        0.030303030303030304,
+        0.1264834234088892
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.4183713312242384,
+      "sum": 19.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0066,
+      "p_holm": 0.019799999999999998
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.02100840336134454,
+      "ci95": [
+        -0.01646090534979424,
+        0.05726872246696035
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.282357151690054,
+      "sum": 5.0,
+      "degenerate_ci": false,
+      "p_raw": 0.3875,
+      "p_holm": 0.775
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.01680672268907563,
+      "ci95": [
+        -0.0648165818490246,
+        0.023809523809523808
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.35538517233293293,
+      "sum": -4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.5983,
+      "p_holm": 0.775
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.09663865546218488,
+      "ci95": [
+        0.06018270147830233,
+        0.13333333333333333
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3100109629500858,
+      "sum": 23.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.07563025210084033,
+      "ci95": [
+        0.04058915926997108,
+        0.11206896551724138
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.26496282250307673,
+      "sum": 18.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0005,
+      "p_holm": 0.0015
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.15126050420168066,
+      "ci95": [
+        0.07508701551530883,
+        0.2290748898678414
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5683443340635956,
+      "sum": 36.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.1134453781512605,
+      "ci95": [
+        0.0708955223880597,
+        0.16049524294937137
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.33081522364265264,
+      "sum": 27.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.06722689075630252,
+      "ci95": [
+        -0.004765406162464985,
+        0.13866129785247425
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5470456508226372,
+      "sum": 16.0,
+      "degenerate_ci": false,
+      "p_raw": 0.09425,
+      "p_holm": 0.09425
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.09663865546218488,
+      "ci95": [
+        0.015493637560333482,
+        0.18265665986592816
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.7596837864382046,
+      "sum": 23.0,
+      "degenerate_ci": false,
+      "p_raw": 0.04135,
+      "p_holm": 0.0827
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.23529411764705882,
+      "ci95": [
+        0.15584252430986098,
+        0.3144187442370256
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.7020870917755331,
+      "sum": 56.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.16806722689075632,
+      "ci95": [
+        0.0819654465799887,
+        0.24890921821163375
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6601282030080394,
+      "sum": 40.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0007,
+      "p_holm": 0.0021
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.01680672268907563,
+      "ci95": [
+        -0.031496062992125984,
+        0.06404098774788428
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3042093792973929,
+      "sum": 4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.61575,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.01680672268907563,
+      "ci95": [
+        -0.03056768558951965,
+        0.06477732793522267
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.4206323003604377,
+      "sum": 4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.6302,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.14705882352941177,
+      "ci95": [
+        0.09795865768988007,
+        0.19823788546255505
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3779410195344127,
+      "sum": 35.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.13025210084033614,
+      "ci95": [
+        0.07450656295576082,
+        0.18584345059606522
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3729355826885259,
+      "sum": 31.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0001,
+      "p_holm": 0.00030000000000000003
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.13865546218487396,
+      "ci95": [
+        0.047608828939301046,
+        0.22529927752219267
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6244807792574738,
+      "sum": 33.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.13025210084033614,
+      "ci95": [
+        0.07627023637607358,
+        0.18103536966084857
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.39491592265447084,
+      "sum": 31.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.004201680672268907,
+      "ci95": [
+        -0.06787549971444888,
+        0.05909090909090909
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.48171545744151867,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.15966386554621848,
+      "ci95": [
+        0.09126082251082251,
+        0.23256747921920226
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5028726470937955,
+      "sum": 38.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.13025210084033614,
+      "ci95": [
+        0.056768558951965066,
+        0.20599291122148816
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.539425326632376,
+      "sum": 31.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00255,
+      "p_holm": 0.0051
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.13445378151260504,
+      "ci95": [
+        0.07657603776024828,
+        0.19291338582677164
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5422934536189428,
+      "sum": 32.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0001,
+      "p_holm": 0.00030000000000000003
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.01680672268907563,
+      "ci95": [
+        -0.06334921292460646,
+        0.02880658436213992
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3307884272209454,
+      "sum": -4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.60035,
+      "p_holm": 0.60035
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.10504201680672269,
+      "ci95": [
+        0.0546218487394958,
+        0.1615720524017467
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3072537234075676,
+      "sum": 25.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00015,
+      "p_holm": 0.00030000000000000003
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.1092436974789916,
+      "ci95": [
+        0.059049328392774436,
+        0.16532554554079693
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.32582037883457826,
+      "sum": 26.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0001,
+      "p_holm": 0.00030000000000000003
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.12605042016806722,
+      "ci95": [
+        0.08369956298155395,
+        0.16988807778281456
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.34505846991205796,
+      "sum": 30.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": -0.029411764705882353,
+      "ci95": [
+        -0.06694607367005379,
+        0.0043859649122807015
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2962075168282612,
+      "sum": -7.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.004201680672268907,
+      "ci95": [
+        -0.008888888888888889,
+        0.019157088122605363
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.11242997481841643,
+      "sum": 1.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.029411764705882353,
+      "ci95": [
+        -0.0684975601152331,
+        0.01327433628318584
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.33623704245928526,
+      "sum": -7.0,
+      "degenerate_ci": false,
+      "p_raw": 0.2534,
+      "p_holm": 0.2534
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.0546218487394958,
+      "ci95": [
+        0.02092050209205021,
+        0.09735052881502258
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.24555041046103018,
+      "sum": 13.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00335,
+      "p_holm": 0.01005
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.0546218487394958,
+      "ci95": [
+        0.018179761415055534,
+        0.09836277924063531
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.26217136121815676,
+      "sum": 13.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00955,
+      "p_holm": 0.0191
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.08403361344537816,
+      "ci95": [
+        0.05439330543933055,
+        0.11392405063291139
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3068784427296977,
+      "sum": 20.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.004201680672268907,
+      "ci95": [
+        -0.03347280334728033,
+        0.025425890695261126
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21539678154344163,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.046218487394957986,
+      "ci95": [
+        0.019683109464258143,
+        0.07907218992248058
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21040042834436293,
+      "sum": 11.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0036,
+      "p_holm": 0.00885
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.046218487394957986,
+      "ci95": [
+        0.019683109464258143,
+        0.07907218992248058
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21040042834436293,
+      "sum": 11.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00295,
+      "p_holm": 0.00885
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.05042016806722689,
+      "ci95": [
+        0.026905829596412557,
+        0.07555555555555556
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21927150177409513,
+      "sum": 12.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0005,
+      "p_holm": 0.002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.0,
+      "ci95": [
+        -0.012345679012345678,
+        0.012345679012345678
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.09186304243492506,
+      "sum": 0.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.037815126050420166,
+      "ci95": [
+        -0.10156408790650406,
+        0.021463872322241354
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.5612661389729287,
+      "sum": -9.0,
+      "degenerate_ci": false,
+      "p_raw": 0.29215,
+      "p_holm": 0.29215
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.21428571428571427,
+      "ci95": [
+        0.12340425531914893,
+        0.3034188034188034
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6366825563156071,
+      "sum": 51.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0001,
+      "p_holm": 0.00030000000000000003
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.20588235294117646,
+      "ci95": [
+        0.1111111111111111,
+        0.30001028806584346
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.6716431287744136,
+      "sum": 49.0,
+      "degenerate_ci": false,
+      "p_raw": 0.00025,
+      "p_holm": 0.0005
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.24369747899159663,
+      "ci95": [
+        0.15199901960784312,
+        0.3360016393442623
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.7402404279808328,
+      "sum": 58.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.012605042016806723,
+      "ci95": [
+        -0.058577405857740586,
+        0.030973451327433628
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.33728992445524936,
+      "sum": -3.0,
+      "degenerate_ci": false,
+      "p_raw": 0.70855,
+      "p_holm": 0.70855
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.15546218487394958,
+      "ci95": [
+        0.09265841471723825,
+        0.21568627450980393
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.39643931625833345,
+      "sum": 37.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.1638655462184874,
+      "ci95": [
+        0.10344509479577554,
+        0.22363158198948033
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.41394084096714406,
+      "sum": 39.0,
+      "degenerate_ci": false,
+      "p_raw": 0.0001,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.17647058823529413,
+      "ci95": [
+        0.11855196717862403,
+        0.23661033163265302
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.42390705978295495,
+      "sum": 42.0,
+      "degenerate_ci": false,
+      "p_raw": 5e-05,
+      "p_holm": 0.0002
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": -0.008403361344537815,
+      "ci95": [
+        -0.058830213903743316,
+        0.03965196288643712
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3896508946935565,
+      "sum": -2.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.008403361344537815,
+      "ci95": [
+        -0.013459057681675777,
+        0.031819540021731235
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18353299381821603,
+      "sum": 2.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.05,
+      "ci95": [
+        0.0,
+        0.13333333333333333
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.28671133537149956,
+      "sum": 3.0,
+      "degenerate_ci": false,
+      "p_raw": 0.50545,
+      "p_holm": 0.9237
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.06666666666666667,
+      "ci95": [
+        -0.16666666666666666,
+        0.01639344262295082
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.36204066943878505,
+      "sum": -4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.3087,
+      "p_holm": 0.9237
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.06666666666666667,
+      "ci95": [
+        -0.17243037135278516,
+        0.016129032258064516
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.36204066943878505,
+      "sum": -4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.3079,
+      "p_holm": 0.9237
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": -0.11666666666666667,
+      "ci95": [
+        -0.2413793103448276,
+        -0.03076923076923077
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.41545020165658497,
+      "sum": -7.0,
+      "degenerate_ci": false,
+      "p_raw": 0.06495,
+      "p_holm": 0.2598
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.016666666666666666,
+      "ci95": [
+        0.0,
+        0.05357142857142857
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.05,
+      "ci95": [
+        -0.11320754716981132,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21978417765108277,
+      "sum": -3.0,
+      "degenerate_ci": false,
+      "p_raw": 0.24875,
+      "p_holm": 0.7404
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.05,
+      "ci95": [
+        -0.11290322580645161,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.21978417765108277,
+      "sum": -3.0,
+      "degenerate_ci": false,
+      "p_raw": 0.2468,
+      "p_holm": 0.7404
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.06666666666666667,
+      "ci95": [
+        -0.14035087719298245,
+        -0.015625
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": -4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.12305,
+      "p_holm": 0.4922
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.0,
+      "ci95": [
+        -0.11864406779661017,
+        0.11290322580645161
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.4509876168016973,
+      "sum": 0.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.0,
+      "ci95": [
+        -0.06666666666666667,
+        0.06560109289617447
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2603778219616477,
+      "sum": 0.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.06666666666666667,
+      "ci95": [
+        0.0,
+        0.15626531862745074
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3117292755628477,
+      "sum": 4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.25355,
+      "p_holm": 0.76065
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.03333333333333333,
+      "ci95": [
+        -0.11290322580645161,
+        0.04838709677419355
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3171198066211135,
+      "sum": -2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.6828,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.03333333333333333,
+      "ci95": [
+        -0.13333333333333333,
+        0.05172413793103448
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3666923463015805,
+      "sum": -2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.7452,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": -0.1,
+      "ci95": [
+        -0.21428571428571427,
+        -0.01639344262295082
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.39915164273532056,
+      "sum": -6.0,
+      "degenerate_ci": false,
+      "p_raw": 0.12375,
+      "p_holm": 0.495
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.03333333333333333,
+      "ci95": [
+        0.0,
+        0.08620689655172414
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.1810203347193925,
+      "sum": 2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.5008,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.07272727272727272,
+        0.03571428571428571
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.22486656432518473,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.03333333333333333,
+      "ci95": [
+        -0.10344827586206896,
+        0.03175883256528399
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.25819888974716115,
+      "sum": -2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.62725,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.06666666666666667,
+      "ci95": [
+        -0.14035087719298245,
+        -0.015625
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2515488742932317,
+      "sum": -4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.1258,
+      "p_holm": 0.5032
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.0,
+      "ci95": [
+        -0.12903225806451613,
+        0.1206896551724138
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.4871223004474547,
+      "sum": 0.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.09090909090909091,
+        0.05172413793103448
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2906256644485449,
+      "sum": -1.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.016666666666666666,
+      "ci95": [
+        -0.03571428571428571,
+        0.07272727272727272
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.22486656432518473,
+      "sum": 1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.03333333333333333,
+      "ci95": [
+        -0.10004237288135592,
+        0.03126240079365061
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.31711980662111355,
+      "sum": -2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.63025,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.05,
+      "ci95": [
+        -0.14516129032258066,
+        0.030314685314685147
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3407369878883921,
+      "sum": -3.0,
+      "degenerate_ci": false,
+      "p_raw": 0.50245,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": -0.06666666666666667,
+      "ci95": [
+        -0.16666666666666666,
+        0.01694915254237288
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.36204066943878505,
+      "sum": -4.0,
+      "degenerate_ci": false,
+      "p_raw": 0.3122,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05263157894736842,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05454545454545454,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05454545454545454,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.12281376518218623,
+        0.07936507936507936
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.43146053364171727,
+      "sum": -1.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": 0.0,
+      "ci95": [
+        -0.05084745762711865,
+        0.04838709677419355
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18411492357966466,
+      "sum": 0.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.03333333333333333,
+      "ci95": [
+        -0.08620689655172414,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.1810203347193925,
+      "sum": -2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.50125,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05263157894736842,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.016666666666666666,
+      "ci95": [
+        -0.034482758620689655,
+        0.07813265931372537
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2248665643251847,
+      "sum": 1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05172413793103448,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05263157894736842,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.0,
+      "ci95": [
+        -0.04918032786885246,
+        0.04918032786885246
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18411492357966466,
+      "sum": 0.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05263157894736842,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05263157894736842,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.016666666666666666,
+      "ci95": [
+        -0.03571428571428571,
+        0.07936507936507936
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2248665643251847,
+      "sum": 1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.0,
+      "ci95": [
+        -0.08196721311475409,
+        0.08333333333333333
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.31889640207164033,
+      "sum": 0.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.03333333333333333,
+      "ci95": [
+        -0.03278688524590164,
+        0.10344827586206896
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2581988897471611,
+      "sum": 2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.6212,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": 0.016666666666666666,
+      "ci95": [
+        0.0,
+        0.05172413793103448
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": 1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05357142857142857,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05357142857142857,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.03333333333333333,
+      "ci95": [
+        0.0,
+        0.08333333333333333
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18102033471939252,
+      "sum": 2.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05357142857142857,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "estimate": 0.0,
+      "ci95": [
+        -0.04838709677419355,
+        0.05084745762711865
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.18411492357966466,
+      "sum": 0.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.03333333333333333,
+      "ci95": [
+        -0.11290322580645161,
+        0.04838709677419355
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.3171198066211135,
+      "sum": -2.0,
+      "degenerate_ci": false,
+      "p_raw": 0.6852,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.07692307692307693,
+        0.03636363636363636
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.22486656432518473,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.07407407407407407,
+        0.03508771929824561
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.22486656432518473,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.0,
+      "sum": 0.0,
+      "degenerate_ci": true,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05357142857142857,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05357142857142857,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false,
+      "p_raw": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "appropriateness",
+      "exploratory": true,
+      "estimate": 0.016666666666666666,
+      "ci95": [
+        -0.05172413793103448,
+        0.08771929824561403
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.2906256644485449,
+      "sum": 1.0,
+      "degenerate_ci": false
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-bdi",
+      "metric": "no_premature_acceptance",
+      "exploratory": true,
+      "estimate": -0.016666666666666666,
+      "ci95": [
+        -0.05357142857142857,
+        0.0
+      ],
+      "bootstrap_replicates": 5000,
+      "sample_sd": 0.12909944487358058,
+      "sum": -1.0,
+      "degenerate_ci": false
+    }
+  ],
+  "blind_informed_sensitivity": [
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.03361344537815126,
+        "ci95": [
+          -0.13679729904368054,
+          0.06477732793522267
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.012605042016806723,
+        "ci95": [
+          -0.1174298128342246,
+          0.1347838299951148
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.38235294117647056,
+        "ci95": [
+          -0.5062336629681758,
+          -0.2524228111606753
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.3487394957983193,
+        "ci95": [
+          -0.4810126582278481,
+          -0.20850620567375894
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.01680672268907563,
+        "ci95": [
+          -0.06372597843918443,
+          0.027450980392156862
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.01680672268907563,
+        "ci95": [
+          -0.08695652173913043,
+          0.04700980392156861
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.14285714285714285,
+        "ci95": [
+          -0.20635241951031424,
+          -0.07661290322580645
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.12605042016806722,
+        "ci95": [
+          -0.1880071129707113,
+          -0.06122226183049642
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.04201680672268908,
+        "ci95": [
+          -0.11160714285714286,
+          0.023715415019762844
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.058823529411764705,
+        "ci95": [
+          -0.1741113107587433,
+          0.051796709266828736
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.5378151260504201,
+        "ci95": [
+          -0.6371317351853926,
+          -0.4387299131730708
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.4957983193277311,
+        "ci95": [
+          -0.5901639344262295,
+          -0.40200546109543156
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.03361344537815126,
+        "ci95": [
+          -0.07981220657276995,
+          0.008584615953825649
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.037815126050420166,
+        "ci95": [
+          -0.09504624163715072,
+          0.020922699623782536
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.21428571428571427,
+        "ci95": [
+          -0.27340897120786517,
+          -0.15744582348305755
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.18067226890756302,
+        "ci95": [
+          -0.23109243697478993,
+          -0.12986856893106893
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.03361344537815126,
+        "ci95": [
+          -0.13004575449341937,
+          0.059769078193663
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.06302521008403361,
+        "ci95": [
+          -0.044899105709699606,
+          0.16972693439501468
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.31092436974789917,
+        "ci95": [
+          -0.4230911330049261,
+          -0.2023634453781515
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.2773109243697479,
+        "ci95": [
+          -0.4061266737936908,
+          -0.15125450180072036
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.029411764705882353,
+        "ci95": [
+          -0.08536738570903298,
+          0.020835512552301223
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.008403361344537815,
+        "ci95": [
+          -0.03765690376569038,
+          0.05603448275862069
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.12184873949579832,
+        "ci95": [
+          -0.16814478386657591,
+          -0.07692307692307693
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.09243697478991597,
+        "ci95": [
+          -0.14122742506051017,
+          -0.04347433683880087
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.025210084033613446,
+        "ci95": [
+          -0.10619939747693466,
+          0.055319569422252114
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.46638655462184875,
+        "ci95": [
+          -0.6160296875,
+          -0.3137884300527563
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.5756302521008403,
+        "ci95": [
+          -0.72165260226139,
+          -0.430277726304086
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.5504201680672269,
+        "ci95": [
+          -0.680855649303008,
+          -0.4144486692015209
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.029411764705882353,
+        "ci95": [
+          -0.0742227853822314,
+          0.013636363636363636
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.23529411764705882,
+        "ci95": [
+          -0.3076923076923077,
+          -0.1673635897873794
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.25210084033613445,
+        "ci95": [
+          -0.3198464912280702,
+          -0.18722798823732925
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.22268907563025211,
+        "ci95": [
+          -0.28340240364691255,
+          -0.16097295864262995
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.04201680672268908,
+        "ci95": [
+          -0.11842105263157894,
+          0.03478369024443001
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.5672268907563025,
+        "ci95": [
+          -0.7213114754098361,
+          -0.4131253147557496
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.6218487394957983,
+        "ci95": [
+          -0.76,
+          -0.48415559772296024
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.5798319327731093,
+        "ci95": [
+          -0.7120015564202334,
+          -0.44854899851442054
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.01680672268907563,
+        "ci95": [
+          -0.05803936688311689,
+          0.023258530754183833
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.31092436974789917,
+        "ci95": [
+          -0.384622641509434,
+          -0.23809523809523808
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.31932773109243695,
+        "ci95": [
+          -0.39130897317298796,
+          -0.24904138839671075
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.3025210084033613,
+        "ci95": [
+          -0.375,
+          -0.23255813953488372
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.03361344537815126,
+        "ci95": [
+          -0.10985557669203043,
+          0.04484902227449818
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.42857142857142855,
+        "ci95": [
+          -0.547514005602241,
+          -0.31004366812227074
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.5210084033613446,
+        "ci95": [
+          -0.6506622311938699,
+          -0.3981434240362812
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.48739495798319327,
+        "ci95": [
+          -0.6,
+          -0.3824884792626728
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.037815126050420166,
+        "ci95": [
+          -0.0800042194092827,
+          0.003861377989284961
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.2184873949579832,
+        "ci95": [
+          -0.2678592788790157,
+          -0.16956521739130434
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.226890756302521,
+        "ci95": [
+          -0.28000836820083685,
+          -0.1760299625468165
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.18907563025210083,
+        "ci95": [
+          -0.25,
+          -0.128559622195986
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.05,
+        "ci95": [
+          0.0,
+          0.13463983050847422
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.12903225806451613,
+          0.13793103448275862
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.13333333333333333,
+        "ci95": [
+          0.0,
+          0.2786885245901639
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.08333333333333333,
+        "ci95": [
+          -0.05457070707070706,
+          0.22807017543859648
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.05,
+        "ci95": [
+          -0.11320754716981132,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.05,
+        "ci95": [
+          -0.11290322580645161,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.05,
+        "ci95": [
+          -0.11290322580645161,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.08333333333333333,
+        "ci95": [
+          0.015625,
+          0.18181818181818182
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.03333333333333333,
+        "ci95": [
+          -0.06454257006874668,
+          0.14545454545454545
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.23333333333333334,
+        "ci95": [
+          0.07933407738095238,
+          0.42105263157894735
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.15,
+        "ci95": [
+          0.016659836065573773,
+          0.3
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.03333333333333333,
+        "ci95": [
+          0.0,
+          0.08620689655172414
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.07272727272727272,
+          0.03571428571428571
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.076953125,
+          0.03508771929824561
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.05,
+        "ci95": [
+          -0.11669117647058823,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.05,
+        "ci95": [
+          0.0,
+          0.11290322580645161
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.06666666666666667,
+          0.06557377049180328
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.016666666666666666,
+        "ci95": [
+          -0.09090909090909091,
+          0.12903225806451613
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.03333333333333333,
+        "ci95": [
+          -0.13333333333333333,
+          0.05172413793103448
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.05263157894736842,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.05454545454545454,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.05454545454545454,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": -0.03333333333333333,
+        "ci95": [
+          -0.08620689655172414,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.08333333333333333,
+        "ci95": [
+          0.016129032258064516,
+          0.1774193548387097
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.05,
+        "ci95": [
+          0.0,
+          0.10909090909090909
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.08333333333333333,
+        "ci95": [
+          0.017543859649122806,
+          0.15789473684210525
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.05172413793103448,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.05263157894736842,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "qwen",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.04918032786885246,
+          0.04918032786885246
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.05,
+          0.05
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.05,
+        "ci95": [
+          -0.05263157894736842,
+          0.16129032258064516
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.06666666666666667,
+        "ci95": [
+          -0.014722850678733026,
+          0.14545454545454545
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.06666666666666667,
+        "ci95": [
+          0.015873015873015872,
+          0.13333333333333333
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gpt",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.04838709677419355,
+          0.05084745762711865
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.07939708141321043,
+          0.08200136612021808
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.05,
+          0.05084745762711865
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "appropriateness",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.05084745762711865,
+          0.04838709677419355
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "cot-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "bdi-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": true
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-baseline",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.05357142857142857,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "judge": "gemma",
+      "contrast": "prism-cot",
+      "metric": "no_premature_acceptance",
+      "blind_minus_informed_delta": {
+        "estimate": -0.016666666666666666,
+        "ci95": [
+          -0.05357142857142857,
+          0.0
+        ],
+        "bootstrap_replicates": 5000,
+        "degenerate_ci": false
+      }
+    }
+  ],
+  "audit": [
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-baseline-qwen.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-baseline-gpt.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-baseline-gemma.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/data4-cot-qwen/items.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/data4-cot-qwen/items.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/data4-cot-qwen/items.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-bdi-qwen.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-bdi-gpt.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-bdi-gemma.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "prism",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-crible-qwen.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "prism",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-crible-gpt.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "prism",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-qwen-crible-gemma.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-baseline-qwen.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-baseline-gpt.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-baseline-gemma.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/data4-cot-gpt/items.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/data4-cot-gpt/items.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/data4-cot-gpt/items.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-bdi-qwen.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-bdi-gpt.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-bdi-gemma.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "prism",
+      "judge": "qwen",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-crible-qwen.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "prism",
+      "judge": "gpt",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-crible-gpt.json"
+    },
+    {
+      "dataset": "data4",
+      "generator": "gpt",
+      "condition": "prism",
+      "judge": "gemma",
+      "valid": 238,
+      "input": "/home/zw/PRICAI/res/blind-gpt-crible-gemma.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-baseline-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-baseline-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-baseline-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-cot-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-cot-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-cot-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-bdi-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-bdi-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-bdi-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "prism",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-prism-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "prism",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-prism-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "qwen",
+      "condition": "prism",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-prism-qwen/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-baseline-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-baseline-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-baseline-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-cot-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-cot-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-cot-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-bdi-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-bdi-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-bdi-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "prism",
+      "judge": "qwen",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/qwen/none60-prism-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "prism",
+      "judge": "gpt",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gpt/none60-prism-gpt/items.json"
+    },
+    {
+      "dataset": "none60",
+      "generator": "gpt",
+      "condition": "prism",
+      "judge": "gemma",
+      "valid": 60,
+      "input": "/home/zw/PRICAI/experiments/none_screening_20261101/evaluation/blind_technical_reruns_budget8192/gemma/none60-prism-gpt/items.json"
+    }
+  ],
+  "total_valid_ratings": 7152
+}

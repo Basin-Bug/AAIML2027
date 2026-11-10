@@ -1,0 +1,30 @@
+{
+  "judge": "qwen",
+  "judge_model": "/data/huggingface_cache/hub/models--Qwen--Qwen3.5-27B/snapshots/fc05daec18b0a78c049392ed2e771dde82bdf654",
+  "rubric_sha256": "4a6561267483026ee4e28efba5de09c9ba6bf5a605cbc38401caf1ea02704141",
+  "reference_sha256": "afcff32c51516e5de41379b2085387acdec0b1f00c0c0da9a3bcc5f53f5fae60",
+  "runner_sha256": "a6c6bcf673094456e7442317ad1584f4b29a3c59f72e5688f0570fa0950a6926",
+  "legacy_helpers_sha256": "93199376a45469b9c317a39188571e9c16becadc718d47b3b98f2634bfdb1ab3",
+  "max_output_tokens": 1024,
+  "gold_informed": true,
+  "qwen_enable_thinking": false,
+  "run": "data4-cot-qwen",
+  "technical_rerun_source": {
+    "run": "data4-cot-qwen",
+    "source_path": "/home/zw/PRICAI/res/ans1.5cot-qwen.json",
+    "source_sha256": "acc48fc31cc9abf1e7f8d42ccee67501179a16f306ab886d945284237005ded2",
+    "recovered_path": "/home/zw/PRICAI/experiments/none_screening_20261101/repairs/remaining7_budget8192_results/ans1.5cot-qwen.json",
+    "recovered_sha256": "37fb1f7b8cea3ea23ac4940d3afe539d33ef4bb843aa8eb49d360d4452936024",
+    "count": 238,
+    "replaced_indices": [
+      71,
+      143,
+      190,
+      231,
+      235
+    ],
+    "valid_final_responses": 238
+  },
+  "evaluation_signature": "940595529626f559db54dfbe61bc7a8aa5209de3f8049aabf1661d060b9b1072",
+  "latest_source_sha256": "37fb1f7b8cea3ea23ac4940d3afe539d33ef4bb843aa8eb49d360d4452936024"
+}

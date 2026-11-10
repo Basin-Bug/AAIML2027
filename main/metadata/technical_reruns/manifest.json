@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "retry_items": 7,
+  "successful": 7,
+  "remaining_failed": 0,
+  "model": "Qwen/Qwen3.5-9B",
+  "retry_max_new_tokens": 8192,
+  "do_sample": false,
+  "enable_thinking": false,
+  "prompt_changed": false,
+  "inference_mode": "two workers, left-padded batches of4 and3",
+  "original_files_modified": false,
+  "runs": [
+    {
+      "run": "data4-cot-qwen",
+      "source_path": "/home/zw/PRICAI/res/ans1.5cot-qwen.json",
+      "source_sha256": "acc48fc31cc9abf1e7f8d42ccee67501179a16f306ab886d945284237005ded2",
+      "recovered_path": "/home/zw/PRICAI/experiments/none_screening_20261101/repairs/remaining7_budget8192_results/ans1.5cot-qwen.json",
+      "recovered_sha256": "37fb1f7b8cea3ea23ac4940d3afe539d33ef4bb843aa8eb49d360d4452936024",
+      "count": 238,
+      "replaced_indices": [
+        71,
+        143,
+        190,
+        231,
+        235
+      ],
+      "valid_final_responses": 238
+    },
+    {
+      "run": "none60-prism-qwen",
+      "source_path": "/home/zw/PRICAI/experiments/none_screening_20261101/qwen35_9b_local_results/ans3-qwen-none60.json",
+      "source_sha256": "1a48888d3d3e06b6cba01f622933b5b4dad3de9c53f6e3fe45cd875eb5b483c4",
+      "recovered_path": "/home/zw/PRICAI/experiments/none_screening_20261101/repairs/remaining7_budget8192_results/ans3-qwen-none60.json",
+      "recovered_sha256": "f25d7592d15d2e5dce915f6c998d88c11068cfafafce33b09e4dd9e5b0bbc733",
+      "count": 60,
+      "replaced_indices": [
+        11
+      ],
+      "valid_final_responses": 60
+    },
+    {
+      "run": "none60-cot-qwen",
+      "source_path": "/home/zw/PRICAI/experiments/none_screening_20261101/qwen35_9b_local_results/ans1.5cot-qwen-none60.json",
+      "source_sha256": "7d35910d73d2f7833b2233e049795638bdba3de04e7482cad80aac14e77fd093",
+      "recovered_path": "/home/zw/PRICAI/experiments/none_screening_20261101/repairs/remaining7_budget8192_results/ans1.5cot-qwen-none60.json",
+      "recovered_sha256": "de58f66e9c9763e95246fd31319bbbe3e63921f57e3551a5391791082c0d562d",
+      "count": 60,
+      "replaced_indices": [
+        34
+      ],
+      "valid_final_responses": 60
+    }
+  ]
+}

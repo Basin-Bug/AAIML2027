@@ -1,0 +1,98 @@
+{
+  "missing_generation_rows": 10,
+  "affected_rating_rows": 60,
+  "policy": "Per user instruction, retain all previously saved scores in the archived analyses without rerunning, rescoring, or excluding these rows. release_response_available=false records the historical missing parsed response only; it is not a score-exclusion flag.",
+  "scores_retained_in_analysis": true,
+  "rows": [
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "release_item_id": "data4:e1f2057d3886796624243459a486b14b262b545b5668bca9564e75f86048b39b",
+      "sample_id": 15,
+      "qa_index": 2,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "release_item_id": "data4:489e797ac409402e96908712c247905e55baef537eadf16c3f79aaccb7b7bfbb",
+      "sample_id": 20,
+      "qa_index": 4,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "release_item_id": "data4:bbfa06096954ad748164b89cc4bdf9cddb4d4b6b727f0fc1e82e53e538a18f35",
+      "sample_id": 27,
+      "qa_index": 0,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "release_item_id": "data4:24b0ba9a056dbb7b448123ad2259e662d1860fe781b28e788704a7f94fb92b08",
+      "sample_id": 27,
+      "qa_index": 1,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "release_item_id": "data4:4a7ce4d9103ebe4b72a82b26d336a1239caaafa6ec72e5b969ffb13752a1b26c",
+      "sample_id": 27,
+      "qa_index": 5,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "baseline",
+      "release_item_id": "data4:2b9174bba4e677991a5b2ba1d4cdbdb01b532d0d89f89e6fa5ef640cd556c8dc",
+      "sample_id": 36,
+      "qa_index": 0,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "bdi",
+      "release_item_id": "data4:9155e72f5345b6a90054aae28f2db6e0494a9a897d491d0474be499c94041be6",
+      "sample_id": 5,
+      "qa_index": 4,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "bdi",
+      "release_item_id": "data4:379676645d985d2fce9b440c108522a004f848db937d0323c6d5620eb890303e",
+      "sample_id": 10,
+      "qa_index": 9,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "bdi",
+      "release_item_id": "data4:01baf7832a6f139e5703ecde0573d6d3a5480c9e80a069618771a6ce9bac2f16",
+      "sample_id": 23,
+      "qa_index": 1,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    },
+    {
+      "dataset": "data4",
+      "generator": "qwen",
+      "condition": "bdi",
+      "release_item_id": "data4:2286a5114497ce80592adf8483ac1cb37f803be95a8cc1b7617843bcdce93203",
+      "sample_id": 31,
+      "qa_index": 2,
+      "reason": "Historical truncation: no Final Response marker; not repaired in this archive update"
+    }
+  ]
+}

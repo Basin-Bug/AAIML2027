@@ -1,0 +1,9 @@
+{
+  "valid_cells": 48,
+  "valid_ratings": 7152,
+  "new_ratings": 2868,
+  "historical_ratings": 4284,
+  "historical_point_estimates_verified_unchanged": 36,
+  "all_rating_raw_json_reparsed": true,
+  "all_source_alignment_checks_passed": true
+}

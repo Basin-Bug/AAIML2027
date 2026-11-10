@@ -1,0 +1,17 @@
+{
+  "judge": "gemma",
+  "judge_model": "/data/huggingface_cache/hub/models--google--gemma-4-31B-it/snapshots/3548789868c5356dbf307c98e6f609007b82b3eb",
+  "rubric_sha256": "4a6561267483026ee4e28efba5de09c9ba6bf5a605cbc38401caf1ea02704141",
+  "reference_sha256": "161acb008316525ab8efceec1b10ae70e3d8e5021943d0b13431a47bf97ac6d0",
+  "runner_sha256": "a043fb049591bc4de7bd4ae9346a76f97008a029d9e02365da24011a40fe063e",
+  "legacy_helpers_sha256": "93199376a45469b9c317a39188571e9c16becadc718d47b3b98f2634bfdb1ab3",
+  "max_output_tokens": 1024,
+  "gold_informed": true,
+  "chat_template": "native_gemma_default",
+  "do_sample": false,
+  "gemma_loader_sha256": "4c3ffa8536cba69771a421ca467f3704cb0df032956de6e82928ce636a0ed2e9",
+  "run": "none60-prism-gpt",
+  "technical_rerun_source": null,
+  "evaluation_signature": "d344aac001dcb47e2ec68c67ad1f799ad44c23719fce6b30f5d252f13bc8eb56",
+  "latest_source_sha256": "e0658812dd669d3401389e3cf806163826ed576077f1f97d1fb67fb6a7b3b6f1"
+}

@@ -1,0 +1,15 @@
+{
+  "judge": "qwen",
+  "judge_model": "/data/huggingface_cache/hub/models--Qwen--Qwen3.5-27B/snapshots/fc05daec18b0a78c049392ed2e771dde82bdf654",
+  "rubric_sha256": "4a6561267483026ee4e28efba5de09c9ba6bf5a605cbc38401caf1ea02704141",
+  "reference_sha256": "161acb008316525ab8efceec1b10ae70e3d8e5021943d0b13431a47bf97ac6d0",
+  "runner_sha256": "a6c6bcf673094456e7442317ad1584f4b29a3c59f72e5688f0570fa0950a6926",
+  "legacy_helpers_sha256": "93199376a45469b9c317a39188571e9c16becadc718d47b3b98f2634bfdb1ab3",
+  "max_output_tokens": 1024,
+  "gold_informed": true,
+  "qwen_enable_thinking": false,
+  "run": "none60-baseline-gpt",
+  "technical_rerun_source": null,
+  "evaluation_signature": "d0b14839e2a6b7de023f1628734f2619b7b5bcb2d1545f00b68ae4adac65a1cd",
+  "latest_source_sha256": "2ed4faf60e133413d2e1bbea65d7991bc4694b070e7682afe6df46b0ebbeff4d"
+}

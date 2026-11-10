@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "judge_cells": 48,
+  "valid_rating_rows": 7152,
+  "classification_identical_to_previous": true,
+  "previous_two_judge_scores_cis_and_contrasts_unchanged": true,
+  "response_summaries": 72,
+  "pairwise_agreement_cells": 48,
+  "all_source_hashes_unchanged": true,
+  "figure_geometry_and_visual_checks": "passed",
+  "model_calls": 0
+}

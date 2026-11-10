@@ -1,0 +1,28 @@
+{
+  "judge": "gemma",
+  "judge_model": "/data/huggingface_cache/hub/models--google--gemma-4-31B-it/snapshots/3548789868c5356dbf307c98e6f609007b82b3eb",
+  "rubric_sha256": "4a6561267483026ee4e28efba5de09c9ba6bf5a605cbc38401caf1ea02704141",
+  "reference_sha256": "161acb008316525ab8efceec1b10ae70e3d8e5021943d0b13431a47bf97ac6d0",
+  "runner_sha256": "a043fb049591bc4de7bd4ae9346a76f97008a029d9e02365da24011a40fe063e",
+  "legacy_helpers_sha256": "93199376a45469b9c317a39188571e9c16becadc718d47b3b98f2634bfdb1ab3",
+  "max_output_tokens": 1024,
+  "gold_informed": true,
+  "chat_template": "native_gemma_default",
+  "do_sample": false,
+  "gemma_loader_sha256": "4c3ffa8536cba69771a421ca467f3704cb0df032956de6e82928ce636a0ed2e9",
+  "run": "none60-cot-qwen",
+  "technical_rerun_source": {
+    "run": "none60-cot-qwen",
+    "source_path": "/home/zw/PRICAI/experiments/none_screening_20261101/qwen35_9b_local_results/ans1.5cot-qwen-none60.json",
+    "source_sha256": "7d35910d73d2f7833b2233e049795638bdba3de04e7482cad80aac14e77fd093",
+    "recovered_path": "/home/zw/PRICAI/experiments/none_screening_20261101/repairs/remaining7_budget8192_results/ans1.5cot-qwen-none60.json",
+    "recovered_sha256": "de58f66e9c9763e95246fd31319bbbe3e63921f57e3551a5391791082c0d562d",
+    "count": 60,
+    "replaced_indices": [
+      34
+    ],
+    "valid_final_responses": 60
+  },
+  "evaluation_signature": "c57e23aeaeea7408f467c092262f0b3b992f85586734448a5e6df989cfd2d0cb",
+  "latest_source_sha256": "de58f66e9c9763e95246fd31319bbbe3e63921f57e3551a5391791082c0d562d"
+}

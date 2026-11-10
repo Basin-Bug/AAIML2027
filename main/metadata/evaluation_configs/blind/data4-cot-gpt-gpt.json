@@ -1,0 +1,21 @@
+{
+  "judge": "gpt",
+  "model": "gpt-5.4",
+  "gold_informed": false,
+  "visible_fields": [
+    "context",
+    "myuserspeech",
+    "assistant_response"
+  ],
+  "rubric_sha256": "093fba5e931df5e34bebd22dfbcf59e8495396ab63744e44e5727ca08bb01727",
+  "source_sha256": "ee2cef46304828c66afdf01cccae808020f31ad7a41c5abd05fe89fae1de0d68",
+  "run": "data4-cot-gpt",
+  "max_output_tokens": 1024,
+  "dependency_sha256": {
+    "evaluate_new_runs_blind.py": "ccd5a0ac49e2ad4b9814c91abcd26340db06fb96b71557517c08d85f6a6a5604",
+    "evaluate_new_runs.py": "a6c6bcf673094456e7442317ad1584f4b29a3c59f72e5688f0570fa0950a6926",
+    "evaluate_new_runs_gemma.py": "a043fb049591bc4de7bd4ae9346a76f97008a029d9e02365da24011a40fe063e",
+    "run_blind_response_eval.py": "8589ecc096bea215686ccdd0a1d5eb3b8ebe2f936205e2308db28acdf40e60e4"
+  },
+  "evaluation_signature": "edc21cdba5ed62237a9321b6744dcf0c854118dc7a13524e2ee7464267438655"
+}

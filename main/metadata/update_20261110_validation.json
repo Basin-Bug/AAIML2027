@@ -1,0 +1,356 @@
+{
+  "base_commit": "8821c602d5e9c7196a726a8756c1e22ba03abe52",
+  "data4": 238,
+  "none60": 60,
+  "combined_items": 298,
+  "combined_clusters": 80,
+  "qwen_gpt_generation_files": 8,
+  "qwen_gpt_items_per_file": 298,
+  "gemini_generation_files": 1,
+  "gemini_items": 238,
+  "informed_files": 24,
+  "blind_files": 24,
+  "items_per_judgment_file": 298,
+  "historical_missing_final_responses": 10,
+  "historical_affected_judgment_rows": 60,
+  "judgment_cells": [
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "baseline",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "cot",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "bdi",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "crible",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "crible",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "qwen",
+      "condition": "crible",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "crible",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "crible",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "qwen",
+      "condition": "crible",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "baseline",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "cot",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "bdi",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "crible",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "crible",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "informed",
+      "generator": "gpt",
+      "condition": "crible",
+      "judge": "gemma",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "crible",
+      "judge": "qwen",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "crible",
+      "judge": "gpt",
+      "items": 298
+    },
+    {
+      "protocol": "blind",
+      "generator": "gpt",
+      "condition": "crible",
+      "judge": "gemma",
+      "items": 298
+    }
+  ],
+  "human_labels_version": "annotator1_original_and_annotator2_corrected",
+  "no_inference_executed": true
+}

@@ -1,0 +1,32 @@
+{
+  "annotator1": {
+    "count": 33,
+    "n": 60,
+    "rate": 0.55,
+    "ci95": [
+      0.4423076923076923,
+      0.6557377049180327
+    ]
+  },
+  "annotator2_corrected": {
+    "count": 45,
+    "n": 60,
+    "rate": 0.75,
+    "ci95": [
+      0.639344262295082,
+      0.8548387096774194
+    ]
+  },
+  "mean_of_two_annotators": {
+    "rate": 0.65,
+    "ci95": [
+      0.5703090734649123,
+      0.7295081967213115
+    ],
+    "pooled_matching_labels": 78,
+    "paired_items": 60,
+    "passage_clusters": 46
+  },
+  "bootstrap_replicates": 5000,
+  "seed": 20260821
+}

@@ -1,0 +1,15 @@
+{
+  "judge": "gpt",
+  "judge_model": "gpt-5.4",
+  "rubric_sha256": "4a6561267483026ee4e28efba5de09c9ba6bf5a605cbc38401caf1ea02704141",
+  "reference_sha256": "afcff32c51516e5de41379b2085387acdec0b1f00c0c0da9a3bcc5f53f5fae60",
+  "runner_sha256": "a6c6bcf673094456e7442317ad1584f4b29a3c59f72e5688f0570fa0950a6926",
+  "legacy_helpers_sha256": "93199376a45469b9c317a39188571e9c16becadc718d47b3b98f2634bfdb1ab3",
+  "max_output_tokens": 1024,
+  "gold_informed": true,
+  "qwen_enable_thinking": false,
+  "run": "data4-cot-gpt",
+  "technical_rerun_source": null,
+  "evaluation_signature": "69603fd174ed25bc0940ac5aa774b1f6cb2dbfc94ce7ac3606ea451d4b7971bc",
+  "latest_source_sha256": "ee2cef46304828c66afdf01cccae808020f31ad7a41c5abd05fe89fae1de0d68"
+}

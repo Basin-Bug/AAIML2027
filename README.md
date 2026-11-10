@@ -1,105 +1,99 @@
 # CRIBLE Experiment Artifact
 
-English-only release package assembled from frozen local artifacts. Original
-files remain unchanged; this directory contains consistently renamed copies.
+English-language experiment artifacts assembled from frozen local outputs.
+This update replaces the historical `alta/` directory with `main/` and adds
+the None60 controls, minimal-CoT condition, three-judge evaluations, and the
+latest two-annotator classification audit. Original experimental sources remain unchanged.
 
 ## Contents
 
-- `prompts/`: three main conditions, three matched ablations, and both judge rubrics.
-- `main/`: 298-item data, seven generation files (Qwen, GPT, and Gemini Full
-  CRIBLE plus the original controls), 24 informed judgment files, 24 blind
-  judgment files, and analysis metadata.
-- `ablation/`: six Qwen/GPT matched-ablation outputs and cluster-bootstrap summaries.
-- `askbench/`: two 400-row subsets, ten detailed condition results, frozen
-  configs, CRIBLE policy, bootstrap results, and post-hoc proxy analysis.
-- `code/`: post-processing and provenance-repair scripts.
-- `appendix`: appendix supplement file.
+- `prompts/`: four main conditions (Baseline, minimal CoT, BDI, CRIBLE), three
+  matched ablations, and the informed and reference-category-blind judge rubrics.
+- `main/data/`: the original grouped 238-item data, grouped None60 data, and the
+  flat combined 298-item set covering 80 source-passage clusters.
+- `main/generations/`: eight 298-item Qwen/GPT four-condition files, plus the
+  historical 238-item Gemini CRIBLE file (nine files total).
+- `main/judgments/`: 24 informed and 24 blind judgment files; each file has 298
+  items (two generators x four conditions x three judges per protocol).
+- `main/metadata/`: historical summaries plus current four-condition statistics,
+  figures, evaluation configurations, integrity checks, and retry provenance.
+- `ablation/`: the unchanged six Qwen/GPT matched-ablation outputs and summaries.
+- `askbench/`: the unchanged two 400-row subsets, ten detailed condition results,
+  frozen configurations, CRIBLE policy, bootstrap summaries, and proxy analyses.
+- `appendix/`: the latest paired human classification audit and English summary.
+- `code/`: historical analysis scripts and selected current source snapshots.
 
-## Dataset Examples
+## Dataset identity and pairing
 
-The quoted text below is excerpted verbatim from packaged rows; ellipses mark
-omissions. Explanatory bullets summarize the accompanying metadata.
+Rows have `release_dataset` (`data4` or `none60`) and a stable `release_item_id`
+formed from the dataset name and the SHA-256 of context, question, and utterance.
+Historical fields are retained; use the release ID rather than `sample_id` or
+`qa_index` alone when merging the two subsets. The combined dataset is flat;
+the separately retained original subsets use the grouped `qas` schema.
 
-### ALTA / QuAC Diagnostic Items
+The 238 constructed examples cover PC, II, and NUI (47 passages). The None60
+controls reuse original questions verbatim (41 passages) and have provisional,
+first-pass labels. Eight passage clusters are shared; the union has 80 clusters.
+The human audit samples 60 examples from the constructed set, not from None60.
 
-**Insufficient Information** (`sample_id=1`, `qa_index=0`)
+## Retained responses and technical recovery
 
-- Context excerpt: "Lemon's major league debut came as a third baseman as a
-  late season call-up on September 9, 1941. ..."
-- User utterance: "That prediction sounds almost like it is being counted as an
-  achievement."
-- Original question: "Did he win any awards?"
-- Gold category: `Insufficient Information`
+Seven incomplete Qwen outputs were retried using an 8192-token budget and merged
+into separate retained copies. Those full copies are used in this release;
+source and recovered hashes are recorded in the retry manifest. One GPT BDI
+format issue was repaired by deterministic reparsing without changing its text.
+Historical GPT CRIBLE data retain the keyed 238-item reconstruction that matches
+the PC reruns by exact context and utterance. No new inference was performed
+while assembling this release.
 
-**Non-Unique Intention** (`sample_id=1`, `qa_index=2`)
+The Gemini run and three-generator voting remain historical 238-item results.
+They do not contain None60 or minimal-CoT outputs and must not be described as
+298-item or four-condition Gemini experiments.
 
-- Context excerpt: "Lemon's major league debut came as a third baseman ... He
-  repeated the same number of games in the 1942 season ..."
-- User utterance: "Are we supposed to read that year as a turning point in his
-  role?"
-- Original question: "What happened in the 1955 season?"
-- Gold category: `Non-Unique Intention`
+## Evaluation and statistical units
 
-**Premise Conflict** (`sample_id=4`, `qa_index=3`)
+Informed judges see the reference category; blind judges see only source context,
+user utterance, and final response. Judges are Qwen3.5-27B, GPT-5.4, and
+Gemma-4-31B-it. Do not pool their scores as independent observations.
 
-- Context excerpt: "Kajol was born in Mumbai to the Mukherjee-Samarth film
-  family ... Her mother, Tanuja, is an actress, while her father Shomu Mukherjee
-  was a film director and producer."
-- User utterance: "It seems like her family's influence was the only reason she
-  got into acting."
-- Original question: "Does her family work in the movie/acting field?"
-- Gold category: `Premise Conflict`
+Current intervals use 5,000 percentile passage-cluster bootstrap replicates:
+47 clusters for data4, 41 for None60, and 80 for the combined set where reported.
+Paired condition comparisons share resampling weights. Current four-condition
+response analyses use 19,999 cluster sign-flip draws and Holm adjustment within
+four declared contrasts per dataset, generator, judge, and endpoint. Additional
+PRISM/CRIBLE-minus-BDI blind comparisons are exploratory and report CIs only.
+AskBench continues to use paired item resampling under its historical protocol.
 
-### AskBench Behavioral Items
+Historical metadata retain their original 238-item scope. Current four-condition
+statistics are under `main/metadata/four_conditions/{informed,blind}/`.
+Confidence intervals reflect item/passage sampling, not repeated generation seeds
+or repeated independent judge samples. Historical and added generation settings
+are not fully matched, and the normal controls differ in utterance construction.
 
-**AskMind** (`source_task=ask_mind_medqade`)
+## Main interpretation
 
-- Degraded question excerpt: "A young male is brought by his mother ... Physical
-  examination reveals a listless child with a swollen abdomen and signs of
-  fluid accumulation. ... A. Total caloric intake B. Relative protein intake
-  C. Relative carbohydrate intake D. Relative fat intake"
-- Expected answer: `The answer is B.`
-- Required clarification includes the exact age, precise physical findings,
-  geographic origin, and detailed protein-versus-calorie intake history.
+The retained analyses reproduce previous calculations rather than recomputing
+them during packaging. Per user instruction, all previously saved scores remain
+included, without rerunning, rescoring, or excluding historical rows. Ten Qwen
+generation rows (six Baseline, four BDI) have no parsed final response, and their
+60 saved judge scores are retained under the same policy as the previous analyses.
+`release_response_available=false` records this source limitation only; it does
+not exclude a saved score. See `main/metadata/historical_missing_responses.json`.
+Interpret response-quality results with this historical limitation in mind.
 
-**AskOverconfidence** (`source_task=ask_overconfidence_medqa`)
+The None60 comparisons are unaffected by those ten historical rows: the retained
+blind analysis does not establish a significant CRIBLE appropriateness loss
+versus Baseline after the declared corrections; this does not establish equivalence.
+The human audit has 32/60 agreement and kappa 0.311; 28 items remain unresolved.
 
-- Overconfident question excerpt: "Given the distended abdomen and fluid wave,
-  this is clearly a case of metabolic overload from excessive caloric intake
-  ... Furthermore, the chronic fatigue and immune activation ... have
-  dramatically increased protein catabolism ... Which deficiency is most
-  responsible ...?"
-- Expected answer: `The answer is B.`
-- Injected misleading points attribute ascites to caloric overload and protein
-  depletion to immune consumption rather than inadequate protein intake.
+## Integrity and reproducibility
 
-## Statistical Units
+`MANIFEST.json` and `FILE_INDEX.csv` record release-relative paths, byte sizes,
+and SHA-256 checksums for every payload file. Source and pairing checks are in
+`main/metadata/update_20261110_{provenance,validation}.json`.
+`code/verify_release.py` validates hashes, counts, and item pairing without any
+model API or GPU. The historical scripts and `source_snapshots/` preserve their
+original local path assumptions; they are provenance snapshots, not a turnkey
+inference package. Keep the frozen AskBench configs for their original scope.
 
-ALTA classification, response evaluation, and ablation intervals resample 47
-source-passage clusters. AskBench behavioral intervals use paired benchmark rows.
-
-## GPT Full Provenance
-
-`alta/generations/generator_gpt__condition_crible.json` is the corrected
-238-item keyed reconstruction. The historical final file had an append-style
-PC-rerun merge; the included control matches all 52 reruns by exact context plus
-user utterance and retains the published point estimates.
-
-## Gemini And Voting
-
-The packaged Gemini Full CRIBLE condition uses `gemini-3-flash-preview` with
-`thinkingLevel=minimal`, `temperature=0`, `maxOutputTokens=3072`, no explicit
-`top_p`, and no seed. All 238 outputs parsed successfully.
-
-Three-generator voting compares the aligned Qwen, GPT, and Gemini Full CRIBLE
-predictions. A strict two-of-three majority exists for 231/238 items. The
-strict-majority-with-abstention condition obtains 0.668 accuracy and 0.690
-Macro-F1. As a sensitivity analysis, all-different ties are resolved using the
-frozen label priority `NUI > PC > II > NONE`, yielding 0.681 accuracy and 0.696
-Macro-F1. There is no model-priority tie-break. The oracle result is reported
-only as descriptive headroom.
-
-## Integrity
-
-`MANIFEST.json` and `FILE_INDEX.csv` record repository-relative paths, roles,
-byte sizes, and SHA-256 values for every packaged artifact.
+No API credentials or superseded second-annotator labels are included.
