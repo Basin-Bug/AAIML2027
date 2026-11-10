@@ -1,4 +1,4 @@
-# CRIBLE ALTA Experiment Artifact
+# CRIBLE Experiment Artifact
 
 English-only release package assembled from frozen local artifacts. Original
 files remain unchanged; this directory contains consistently renamed copies.
@@ -6,13 +6,14 @@ files remain unchanged; this directory contains consistently renamed copies.
 ## Contents
 
 - `prompts/`: three main conditions, three matched ablations, and both judge rubrics.
-- `alta/`: 238-item data, seven generation files (Qwen, GPT, and Gemini Full
-  CRIBLE plus the original controls), 18 informed judgment files, 18 blind
+- `main/`: 298-item data, seven generation files (Qwen, GPT, and Gemini Full
+  CRIBLE plus the original controls), 24 informed judgment files, 24 blind
   judgment files, and analysis metadata.
 - `ablation/`: six Qwen/GPT matched-ablation outputs and cluster-bootstrap summaries.
 - `askbench/`: two 400-row subsets, ten detailed condition results, frozen
   configs, CRIBLE policy, bootstrap results, and post-hoc proxy analysis.
 - `code/`: post-processing and provenance-repair scripts.
+- `appendix`: appendix supplement file.
 
 ## Dataset Examples
 
